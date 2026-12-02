@@ -1,0 +1,1463 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Macau and Hong Kong, 16–22 December 2026: the full plan, with the solo routes.">
+<title>Hong Kong at Two Speeds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;500;700&display=swap">
+
+<style>
+:root{
+  --paper:#EDF0EE; --surface:#FFFFFF; --surface-2:#E4E9E6;
+  --ink:#0F1C1E; --ink-2:#31423F; --mute:#6E7C7A;
+  --rule:#CBD4D0; --rule-2:#DCE3DF;
+  --you:#D93F22; --you-soft:#FBE9E4;
+  --grp:#3F7365; --grp-soft:#E2EEEA;
+  --azul:#2F6088; --azul-soft:#E4EDF4;
+  --gold:#9A7B2E; --gold-soft:#F4EEDD;
+  --mtr-tw:#E2231A; --mtr-is:#0075C2; --mtr-kt:#00A040; --mtr-tc:#F7943E;
+  --mtr-ae:#00888A; --mtr-tm:#923011; --mtr-er:#53B7E8;
+  --accent:var(--ink); --accent-soft:var(--surface-2);
+  --f-disp:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --maxw:1120px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0C1517; --surface:#121F21; --surface-2:#18272A;
+    --ink:#E6ECE9; --ink-2:#B3C2BE; --mute:#889894;
+    --rule:#26383B; --rule-2:#1D2E31;
+    --you:#FF6A4A; --you-soft:#2A1712;
+    --grp:#6FB3A0; --grp-soft:#13231F;
+    --azul:#6BA6D6; --azul-soft:#12222E;
+    --gold:#D4B15C; --gold-soft:#221D10; --mtr-er:#5FC0EE; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0C1517; --surface:#121F21; --surface-2:#18272A;
+  --ink:#E6ECE9; --ink-2:#B3C2BE; --mute:#889894;
+  --rule:#26383B; --rule-2:#1D2E31;
+  --you:#FF6A4A; --you-soft:#2A1712;
+  --grp:#6FB3A0; --grp-soft:#13231F;
+  --azul:#6BA6D6; --azul-soft:#12222E;
+  --gold:#D4B15C; --gold-soft:#221D10; --mtr-er:#5FC0EE; color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+a{color:var(--you);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--you);outline-offset:2px}
+
+.mast{border-bottom:2px solid var(--ink);padding:44px 0 28px}
+.kicker{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-weight:500;margin:0 0 18px;display:flex;gap:14px;flex-wrap:wrap}
+.kicker span:not(:last-child):after{content:"·";margin-left:14px;color:var(--rule)}
+h1{font-family:var(--f-disp);font-weight:800;letter-spacing:-.03em;line-height:.94;font-size:clamp(2.6rem,7.4vw,5.1rem);margin:0;text-wrap:balance}
+h1 .sp1{color:var(--you)} h1 .sp2{color:var(--grp)}
+h1 .zh{display:block;font-size:.34em;letter-spacing:.12em;font-weight:500;color:var(--mute);margin-top:.5em;line-height:1}
+.dek{font-size:1.14rem;color:var(--ink-2);max-width:62ch;margin:22px 0 0;line-height:1.55}
+.dek b{color:var(--ink);font-weight:600}
+.dek .y{color:var(--you);font-style:italic} .dek .g{color:var(--grp);font-style:italic}
+
+.glance{padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+.lbl{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-weight:500;margin:0 0 14px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 18px;font-family:var(--f-mono);font-size:11.5px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.gstrip{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.gcell{background:var(--surface);padding:12px 12px 14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.gcell .n{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--ink)}
+.gcell .p{font-family:var(--f-disp);font-weight:700;font-size:.92rem;line-height:1.2;letter-spacing:-.01em}
+.gcell .z{font-size:.76rem;color:var(--mute)}
+.gcell .bar{height:4px;margin-top:auto;background:var(--ink)}
+.gcell .p + .z{margin-bottom:6px}
+.gcell.split .bar{background:linear-gradient(90deg,var(--you) 0 50%,var(--grp) 50% 100%)}
+.gcell.mac .bar{background:var(--azul)} .gcell.mac .n{color:var(--azul)}
+.total{margin:16px 0 0;font-size:.95rem;color:var(--ink-2)}
+.total b{font-family:var(--f-mono);color:var(--you);font-weight:700;font-variant-numeric:tabular-nums}
+.total b.g{color:var(--grp)}
+
+/* film callout */
+.film{padding:28px 0 32px;border-bottom:1px solid var(--rule)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.fcard{background:var(--surface);padding:20px 22px 22px}
+.fcard .who{font-family:var(--f-mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.fcard .who:before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
+.fcard h4{font-family:var(--f-disp);font-weight:800;font-size:1.3rem;letter-spacing:-.02em;margin:0 0 6px;line-height:1.15}
+.fcard .when{font-family:var(--f-mono);font-size:.84rem;color:var(--ink);font-weight:700;margin:0 0 10px}
+.fcard p{margin:0 0 8px;font-size:.93rem;color:var(--ink-2);line-height:1.52}
+.fcard p:last-child{margin:0}
+
+/* day */
+.day{border-bottom:1px solid var(--rule);padding-bottom:40px}
+.day.mac{--accent:var(--azul);--accent-soft:var(--azul-soft)}
+.dhead{position:sticky;top:0;z-index:5;background:var(--paper);padding:26px 0 14px;border-bottom:1px solid var(--rule-2);margin-bottom:10px}
+.day.mac .dhead:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:repeating-linear-gradient(115deg,var(--azul) 0 5px,transparent 5px 11px);opacity:.5}
+.dnum{font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin:0 0 7px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.dnum .tag{color:var(--mute);font-weight:400;letter-spacing:.1em}
+.dhead h3{font-family:var(--f-disp);font-weight:800;letter-spacing:-.025em;font-size:clamp(1.5rem,3.6vw,2.15rem);margin:0;line-height:1.05;text-wrap:balance}
+.dhead h3 .zh{color:var(--mute);font-weight:500;font-size:.6em;letter-spacing:.06em;margin-left:.5em}
+.dsum{margin:9px 0 0;color:var(--ink-2);font-size:.97rem;max-width:72ch}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
+
+.stop{display:grid;grid-template-columns:74px 1fr;gap:20px;padding:14px 0;border-top:1px solid var(--rule-2)}
+.dhead + .stop,.dhead + .leg{border-top:0}
+.t{font-family:var(--f-mono);font-size:.83rem;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;padding-top:3px;letter-spacing:-.02em}
+.s h4{font-family:var(--f-disp);font-weight:700;font-size:1.04rem;margin:0 0 5px;letter-spacing:-.012em;line-height:1.28}
+.s h4 .zh{color:var(--mute);font-weight:500;font-size:.82em;margin-left:.4em;font-family:var(--f-body)}
+.s p{margin:0;color:var(--ink-2);font-size:.94rem;line-height:1.55;max-width:64ch}
+.s p + p{margin-top:6px}
+.meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.chip{font-family:var(--f-mono);font-size:10.5px;font-weight:500;letter-spacing:.04em;padding:3px 8px;border:1px solid var(--rule);color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip.cost{color:var(--ink);border-color:var(--ink-2)}
+.chip.star{color:var(--ink);border-color:var(--ink);background:var(--surface-2)}
+.chip.book{color:var(--gold);border-color:var(--gold)}
+.chip.save{color:var(--gold);border-color:var(--gold);background:var(--gold-soft);font-weight:700}
+.chip.join{color:var(--grp);border-color:var(--grp)}
+.chip.sy{color:var(--you);border-color:var(--you);background:var(--you-soft);font-weight:700}
+.chip.sg{color:var(--grp);border-color:var(--grp);background:var(--grp-soft);font-weight:700}
+
+.leg{display:grid;grid-template-columns:74px 1fr;gap:20px;padding:7px 0;font-family:var(--f-mono);font-size:11.5px;color:var(--mute)}
+.leg .t{color:var(--mute);font-weight:400;font-size:.72rem;padding-top:2px}
+.leg .r{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.line{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink);font-size:10.5px;letter-spacing:.03em;text-transform:uppercase}
+.line:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--l,var(--grp));flex:none}
+
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;background:linear-gradient(var(--rule),var(--rule)) center top/1px 100% no-repeat}
+.track{min-width:0}
+.track.you{--tk:var(--you)} .track.grp{--tk:var(--grp)}
+.tlabel{font-family:var(--f-mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tk);margin:16px 0 2px;display:flex;align-items:center;gap:8px}
+.tlabel:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--tk);flex:none}
+.track .stop,.track .leg{grid-template-columns:52px 1fr;gap:12px}
+.track .t{color:var(--tk)} .track .leg .t{color:var(--mute)}
+.tlabel + .stop,.tlabel + .leg{border-top:0}
+
+.addon{margin:12px 0 4px;padding:4px 18px 8px;border-left:3px solid var(--you);background:var(--you-soft)}
+.addon .tlabel{--tk:var(--you);margin-top:12px}
+.addon .stop{grid-template-columns:62px 1fr;gap:14px;border-top-color:transparent}
+.addon .t{color:var(--you)}
+.addon .leg{grid-template-columns:62px 1fr;gap:14px}
+
+.meet{display:grid;grid-template-columns:74px 1fr;gap:20px;margin:20px 0 6px;padding:14px 0 15px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.meet .t{color:var(--ink);font-size:.9rem}
+.meet .who{font-family:var(--f-mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 4px}
+.meet h4{font-family:var(--f-disp);font-weight:800;font-size:1.12rem;margin:0 0 4px;letter-spacing:-.015em}
+.meet h4 .zh{font-family:var(--f-body);font-weight:500;color:var(--mute);font-size:.85em}
+.meet p{margin:0;color:var(--ink-2);font-size:.94rem;max-width:72ch}
+.day.mac .meet{border-color:var(--azul)} .day.mac .meet .t,.day.mac .meet .who{color:var(--azul)}
+
+.note{border-left:2px solid var(--gold);background:var(--gold-soft);padding:12px 16px;margin:16px 0 0;font-size:.93rem;color:var(--ink-2);max-width:72ch}
+.note b{color:var(--ink);font-weight:600}
+
+.prac{padding:40px 0 16px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.card{background:var(--surface);padding:20px 20px 22px}
+.card h4{font-family:var(--f-disp);font-weight:700;font-size:1.02rem;margin:0 0 12px;letter-spacing:-.01em}
+.card h4 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.card p{margin:0 0 9px;font-size:.92rem;color:var(--ink-2);line-height:1.52}
+.card p:last-child{margin-bottom:0}
+.card b{color:var(--ink);font-weight:600}
+.card ul{margin:0;padding-left:18px;font-size:.92rem;color:var(--ink-2)}
+.card li{margin-bottom:6px}
+dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:7px 14px;font-size:.9rem}
+dt{color:var(--ink-2)}
+dd{margin:0;font-family:var(--f-mono);font-size:.82rem;font-variant-numeric:tabular-nums;text-align:right;color:var(--ink);font-weight:500}
+dl .tot{border-top:1px solid var(--rule);padding-top:7px;font-weight:600;color:var(--ink)}
+dl dd.tot{font-weight:700}
+dl.ph{grid-template-columns:auto 1fr;gap:9px 14px;margin-top:10px}
+dl.ph dt{font-family:var(--f-mono);font-size:1.05rem;color:var(--ink)}
+dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--ink-2);font-weight:400}
+
+.foot{border-top:2px solid var(--ink);margin-top:30px;padding:22px 0 60px;color:var(--mute);font-size:.87rem;max-width:74ch}
+.foot p{margin:0 0 12px}
+.foot b{color:var(--ink-2);font-weight:600}
+
+/* meet-ups table */
+.meets{padding:28px 0 32px;border-bottom:1px solid var(--rule)}
+.tscroll{overflow-x:auto}
+.mtab{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+.mtab th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:left;font-weight:500;padding:0 14px 8px 0;border-bottom:2px solid var(--ink)}
+.mtab td{padding:9px 14px 9px 0;border-bottom:1px solid var(--rule-2);vertical-align:top;color:var(--ink-2)}
+.mtab td.d{font-family:var(--f-mono);font-size:.8rem;font-weight:700;color:var(--ink);white-space:nowrap}
+.mtab td.tm{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);white-space:nowrap}
+.mtab tr.mac td.d,.mtab tr.mac td.tm{color:var(--azul)}
+.mtab b{color:var(--ink);font-weight:600}
+.mcap{margin:12px 0 0;font-size:.9rem;color:var(--mute);max-width:72ch}
+
+/* checklist */
+.chk{list-style:none;margin:0;padding:0}
+.chk li{position:relative;padding-left:24px;margin-bottom:7px;font-size:.91rem;color:var(--ink-2);line-height:1.45}
+.chk li:before{content:"";position:absolute;left:0;top:.28em;width:12px;height:12px;border:1.5px solid var(--ink-2)}
+.cw{font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin:14px 0 7px;font-weight:700}
+.cw:first-of-type{margin-top:0}
+.chk li.cw{padding-left:0}
+.chk li.cw:before{display:none}
+
+
+/* cheap-eats section */
+.sub{font-family:var(--f-disp);font-weight:800;font-size:1.3rem;letter-spacing:-.02em;margin:0 0 12px}
+.mtab td.vy{color:var(--grp);font-weight:600;white-space:nowrap}
+.mtab td.va{color:var(--gold);font-weight:600}
+.mtab td.vn{color:var(--mute)}
+.mtab tr.mac td:first-child b{color:var(--azul)}
+#cheap{border-top:1px solid var(--rule)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:900px){.gstrip{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:760px){
+  .seg{grid-template-columns:1fr;background:none}
+  .track.grp{border-top:1px dashed var(--rule);margin-top:10px}
+  .fgrid{grid-template-columns:1fr}
+  .stop,.leg,.meet{grid-template-columns:56px 1fr;gap:13px}
+  .dhead{position:static}
+  body{font-size:16px}
+}
+@media (max-width:560px){.gstrip{grid-template-columns:1fr}}
+/* where you sleep, under the week strip */
+.beds{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;margin-top:8px}
+.bed{background:var(--surface);border-top:3px solid var(--ink);padding:9px 12px 11px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.04em;color:var(--mute);min-width:0;line-height:1.45}
+.bed b{display:block;font-family:var(--f-disp);font-size:.9rem;letter-spacing:-.01em;color:var(--ink);font-weight:700;margin:2px 0 1px}
+.bed.mac{grid-column:span 2;border-top-color:var(--azul)} .bed.mac .k{color:var(--azul)}
+.bed.hk{grid-column:span 4}
+.bed.out{border-top-color:var(--rule)}
+.bed .k{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.gcell.mac.split .bar{background:linear-gradient(90deg,var(--you) 0 50%,var(--grp) 50% 100%)}
+.gcell.part .bar{background:linear-gradient(90deg,var(--you) 0 35%,var(--ink) 35% 100%)}
+@media (max-width:900px){.beds{grid-template-columns:1fr}.bed.mac,.bed.hk{grid-column:auto}}
+/* your backups and optional extras */
+.alt{margin:10px 0 8px 64px;padding:10px 14px 11px;border:1px dashed var(--you);background:var(--surface);font-size:.9rem;line-height:1.5;color:var(--ink-2);max-width:72ch}
+.addon .alt{margin-left:76px}
+.alt p{margin:0}
+.alt p + p{margin-top:7px}
+.alt b{color:var(--ink);font-weight:600}
+.alt .k{display:inline-block;font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:1px 6px;margin-right:8px;border:1px solid currentColor;vertical-align:1px}
+.alt .k.b{color:var(--you)}
+.alt .k.o{color:var(--gold)}
+@media (max-width:560px){.alt,.addon .alt{margin-left:0}}
+#mine{border-top:1px solid var(--rule)}
+#mymap{border-top:1px solid var(--rule)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <p class="kicker"><span>Macau &amp; Hong Kong</span><span>Wed 16 – Tue 22 December 2026</span><span>2 nights Macau · 4 nights Hong Kong</span><span>Party of six</span><span>Two speeds</span></p>
+  <h1>Hong Kong at<br><span class="sp1">Two</span> <span class="sp2">Speeds</span><span class="zh">澳門 · 香港</span></h1>
+  <p class="dek">Seven days, two paces, two cities. You land and go straight over the bridge to Macau for two nights in the old town, then four nights on Nathan Road. Most of the week everyone does together: Macau's light festival, the Cotai shows, the Peak at sunset, the Big Buddha, a Sunday at the races. On the split days <span class="y">you go hardcore</span> — a fort at sunrise, the Coloane hills, a dawn ridge, Lion Rock, five temples — while <span class="g">the others go easy</span> — lie-ins, casinos, yum cha, massages.</p>
+  <p class="dek" style="font-size:1rem;margin-top:12px"><b>Nobody is abandoned</b> — on split days all six meet for lunch and for dinner. <b>Everything is priced for the cheapest sensible option</b>, with the saving marked wherever a cheaper route exists. And the timing is lucky three times: Macau runs a free coach for foreign visitors from Hong Kong's airport, Light Up Macao is on both your Macau nights, and <i>Avengers: Doomsday</i> opens in Hong Kong the day you land.</p>
+</header>
+
+<section class="glance">
+  <p class="lbl">The week</p>
+  <div class="legend">
+    <span><i style="background:var(--ink)"></i>Together</span>
+    <span><i style="background:var(--you)"></i>You · hardcore</span>
+    <span><i style="background:var(--grp)"></i>The group · chill</span>
+    <span><i style="background:var(--azul)"></i>Macau</span>
+  </div>
+  <div class="gstrip">
+    <div class="gcell mac"><span class="n">WED 16 · land 11:00</span><span class="p">Straight over the bridge</span><span class="z">Together · free coach · Macau lights</span><span class="bar"></span></div>
+    <div class="gcell mac split"><span class="n">THU 17</span><span class="p">Two forts, Coloane &amp; Cotai</span><span class="z">Split by day · together at night</span><span class="bar"></span></div>
+    <div class="gcell"><span class="n">FRI 18</span><span class="p">Back to the harbour</span><span class="z">Together · Macau → TST</span><span class="bar"></span></div>
+    <div class="gcell part"><span class="n">SAT 19</span><span class="p">Ridge at dawn, Peak at dusk</span><span class="z">Your ridge · together from lunch</span><span class="bar"></span></div>
+    <div class="gcell split"><span class="n">SUN 20 · race day</span><span class="p">Lion Rock to Sham Shui Po</span><span class="z">Split · Sha Tin races · your indie night</span><span class="bar"></span></div>
+    <div class="gcell"><span class="n">MON 21</span><span class="p">Big Buddha &amp; movie night</span><span class="z">Together</span><span class="bar"></span></div>
+    <div class="gcell"><span class="n">TUE 22 · fly 14:00</span><span class="p">Out by bus</span><span class="z">Together</span><span class="bar"></span></div>
+  </div>
+  <div class="beds">
+    <div class="bed mac"><span class="k">Nights of 16 &amp; 17</span><b>Hong Thai Hotel, Macau</b>177–179 Rua de Cinco de Outubro · a short walk to Senado Square</div>
+    <div class="bed hk"><span class="k">Nights of 18 – 21</span><b>Hop Inn on Nathan Road</b>Mirador Mansion, 58 Nathan Road, Tsim Sha Tsui · check-in from 15:00</div>
+    <div class="bed out"><span class="k">22 Dec</span><b>Fly 14:00</b>A21 from Nathan Road by 10:15</div>
+  </div>
+  <p class="total">Your week: roughly <b>194,000 steps</b>, about <b>143 km</b>. The group's: roughly <b class="g">84,000</b>. Both Macau evenings fall inside Light Up Macao, and the two days that queue worst — Macau's Thursday and Lantau's Monday — are weekdays. Sunday is a split day on purpose: your markets are at their liveliest, and Sha Tin has a race meeting. Your gatekept list of little things near both beds comes after Tuesday.</p>
+  <p class="mcap" style="margin-top:12px">Budget tips, cheap eats and the cheapest shops are collected in <a href="#cheap">Eat cheap, shop cheap, travel cheap</a>, near the end.</p>
+</section>
+
+<section class="film">
+  <p class="lbl">The film, two ways</p>
+  <div class="fgrid">
+    <div class="fcard">
+      <p class="who" style="color:var(--ink)">All six</p>
+      <h4><i>Avengers: Doomsday</i> or <i>Dune: Part Three</i></h4>
+      <p class="when">Mon 21 Dec · ≈ 20:45 · after the last dinner</p>
+      <p><i>Doomsday</i> opens in Hong Kong on <b>Wednesday 16 December</b>, two days ahead of the US, and <i>Dune: Part Three</i> is listed for the same week, so both open while you're in Macau. By Monday the opening rush is over: six seats together on a weekday evening are easy to get and cost less than at the weekend.</p>
+      <p>The nearest cinema is straight across the road: <b>Emperor Cinemas, 7/F iSQUARE, 63 Nathan Road</b>, opposite Mirador Mansion, with Hong Kong's largest IMAX screen. Standard seats run roughly <b>HK$75–120</b> and IMAX HK$130–240. Book six together online a couple of days ahead. Films run in English with Chinese subtitles.</p>
+    </div>
+    <div class="fcard">
+      <p class="who" style="color:var(--you)">You, alone</p>
+      <h4>An indie at Broadway Cinematheque <span style="font-family:var(--f-body);font-weight:500;color:var(--mute);font-size:.7em">百老匯電影中心</span></h4>
+      <p class="when">Sun 20 Dec · ≈ 21:00 · after the split-day dinner</p>
+      <p>Hong Kong's only dedicated arthouse cinema, at <b>Prosperous Garden, 3 Public Square Street, Yau Ma Tei</b> — a 35-minute walk from Sunday's dinner, and three minutes from Temple Street. Independent and world cinema, four small houses, and a film bookshop next door.</p>
+      <p>Around <b>HK$80</b>. Check the programme on the cinema's website the day before.</p>
+    </div>
+  </div>
+</section>
+
+<section class="meets">
+  <p class="lbl">Every meet-up · screenshot this</p>
+  <div class="tscroll">
+    <table class="mtab">
+      <thead><tr><th>Day</th><th>Time</th><th>Meet at</th><th>Getting there</th></tr></thead>
+      <tbody>
+        <tr class="mac"><td class="d">Thu 17</td><td class="tm">11:45</td><td><b>A-Ma Temple</b>, the front courtyard</td><td>You: on foot from Mandarin's House · Group: bus or taxi from the hotel</td></tr>
+        <tr class="mac"><td class="d">Thu 17</td><td class="tm">18:30</td><td><b>Broadway Food Street</b>, beside Galaxy, Cotai</td><td>You: bus from Hac Sa · Group: next door to Galaxy</td></tr>
+        <tr class="mac"><td class="d">Fri 18</td><td class="tm">09:00</td><td><b>Hong Thai Hotel</b> lobby — breakfast, then check out</td><td>Your dawn walk ends here</td></tr>
+        <tr><td class="d">Sat 19</td><td class="tm">13:00</td><td><b>Lock Cha Tea House</b>, Hong Kong Park</td><td>Admiralty MTR, then up through the park</td></tr>
+        <tr><td class="d">Sat 19</td><td class="tm">17:30</td><td><b>Lugard Road</b>, the western lookout, for sunset</td><td>You: minibus 1 from Central at 16:35 · Group: minibus 1 at 16:00</td></tr>
+        <tr><td class="d">Sun 20</td><td class="tm">12:45</td><td><b>Sha Tin Racecourse</b>, public stands by the station exit</td><td>East Rail to Racecourse · race days only</td></tr>
+        <tr><td class="d">Sun 20</td><td class="tm">19:00</td><td><b>Dragon Centre</b>, Yen Chow Street, Sham Shui Po</td><td>Sham Shui Po MTR</td></tr>
+        <tr><td class="d">Mon 21</td><td class="tm">10:45</td><td><b>Foot of the Big Buddha steps</b>, Ngong Ping</td><td>Bus 23 from Tung Chung</td></tr>
+        <tr><td class="d">Mon 21</td><td class="tm">19:00</td><td><b>Mirador Mansion</b>, Nathan Road entrance</td><td>Your front door</td></tr>
+        <tr><td class="d">Tue 22</td><td class="tm">10:15</td><td><b>Airport-bound A21 stop</b> nearest Mirador on Nathan Road</td><td>Check the stop in the Citybus app the night before</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="mcap">Wednesday and Friday the six of you are together all day, apart from your early and late add-ons. If someone's running late, the rule is simple: the rest wait 15 minutes, then carry on to the next stop and share live locations.</p>
+</section>
+
+<!-- ================= WED 16 · MACAU ================= -->
+<section class="day mac">
+  <div class="dhead">
+    <p class="dnum">Wed 16 Dec <span class="tag">Day 1 · arrival · Macau · together</span></p>
+    <h3>Straight over the bridge<span class="zh">港珠澳大橋 · 澳門</span></h3>
+    <p class="dsum">Land at 11:00 and don't enter Hong Kong at all. Macau's tourism office gives foreign visitors a free coach from inside the airport's transfer area, across the 55 km Hong Kong–Zhuhai–Macau Bridge, to Macau's border post: no Hong Kong immigration and no fare. You're in the old town by mid-afternoon, a short walk from the Ruins of St Paul's. After sunset from Monte Fort comes dinner at Woodlands, then Light Up Macao at the Science Center, Nam Van Lake and Barra.</p>
+    <div class="steps"><span class="chip sg">All · ≈ 16,000 steps</span><span class="chip sy">You · ≈ 20,000 with the walk home</span></div>
+  </div>
+
+  <div class="stop"><div class="t">11:00</div><div class="s">
+    <h4>Land at HKG · stay airside</h4>
+    <p>Follow the signs for <b>Mainland / Macao transfer</b> to the <b>E2 Transfer Area</b>. Don't go through immigration and don't collect your bags: once you pass immigration you can't get back to the coach counter.</p>
+    <div class="meta"><span class="chip star">Don't pass immigration</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">11:30</div><div class="s">
+    <h4>Counters 38–40 · check in for the free coach</h4>
+    <p>Show your passports, your boarding passes to Hong Kong and the airline's baggage receipts, and sign the tourism office's declaration. The operator, Macau HK Airport Direct, moves your checked bags across to the coach. With checked bags you must check in at least 60 minutes before departure, so aim for the <b>13:00 coach</b>. One bag each, up to 23 kg, is included; an extra piece costs HK$90.</p>
+    <div class="meta"><span class="chip save">Free · saves HK$75 each</span><span class="chip book">Free ticket at the counter · don't pay online</span><span class="chip">Offer runs to 31 Dec 2026</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">12:00</div><div class="s">
+    <h4>Lunch airside</h4>
+    <p>There's an hour to spare, so eat in the transfer area. Keep the hotel booking and your return flight details to hand: the operator can ask for proof of where you're staying.</p>
+  </div></div>
+
+  <div class="leg"><div class="t">13:00</div><div class="r"><span class="line" style="--l:var(--azul)">Free coach</span> SkyPier Terminal → Macau Port of the bridge · 45 min · later coaches at 13:30, 14:00 and on until 21:30</div></div>
+
+  <div class="stop"><div class="t">13:45</div><div class="s">
+    <h4>Macau immigration, then cash</h4>
+    <p>Indian passports are visa-free in Macau for up to 30 days: no form, no fee.</p>
+    <p><b>Get patacas before the taxi rank.</b> Macau's taxis, its MOP 6 buses and the light rail's ticket machines want cash, and many small shops refuse foreign cards. Withdraw about MOP 400–500 each at an ATM in the arrivals hall, and if it offers to charge you in rupees, choose patacas. Guides also list an exchange counter there, for the US dollar backup.</p>
+    <div class="meta"><span class="chip star">Visa-free · 30 days</span><span class="chip cost">MOP 400–500 each in cash</span></div>
+  </div></div>
+
+  <div class="leg"><div class="t">14:10</div><div class="r"><span class="line" style="--l:var(--azul)">Taxi</span> Macau Port → Hong Thai Hotel · ≈ 20 min · two cabs for six · ≈ MOP 85–95 each with the port and luggage surcharges</div></div>
+
+  <div class="note" style="margin:6px 0 10px"><b>If the free coach doesn't work out.</b> Seats are first come, first served. If it's full, clear Hong Kong immigration as normal and take the public route: bus B4 to the bridge's Hong Kong Port (≈ HK$10), then the 24-hour bridge shuttle (HK$65). It takes about as long and costs HK$75 each. <b>The cheap way from Macau Port</b> is bus 101X (MOP 6, exact change) to Ferreira do Amaral, then a 20-minute walk with your bags; the taxis cost about MOP 25 a head more and save forty minutes on the day you've flown.</div>
+
+  <div class="stop"><div class="t">14:45</div><div class="s">
+    <h4>Hong Thai Hotel · drop bags</h4>
+    <p>177–179 Rua de Cinco de Outubro, in the old bazaar streets between the Ruins of St Paul's and the Inner Harbour. If the rooms aren't ready, leave the bags and head out.</p>
+  </div></div>
+
+  <div class="stop"><div class="t">15:30</div><div class="s">
+    <h4>The heritage core in daylight <span class="zh">議事亭前地 · 大三巴</span></h4>
+    <p>Senado Square on its black-and-white wave paving, St Dominic's Church, the Ruins of St Paul's — a 1602 Jesuit facade that outlived an 1835 fire — the Na Tcha Temple and Old City Walls hidden behind it, and Monte Fort above. On the way from the hotel: the 1917 Tak Seng On pawnshop on Avenida de Almeida Ribeiro, and almond cookies being pressed and baked over charcoal in the lanes below the Ruins. Watch the sun go down from the fort's walls at about 17:45; it closes at 19:00.</p>
+    <div class="meta"><span class="chip star">Free</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">18:00</div><div class="s">
+    <h4>Dinner · Woodlands, or Rua da Felicidade</h4>
+    <p>Walk down past Senado Square, usually dressed for Christmas, then east past the Grand Lisboa's golden lotus to <b>Woodlands</b>, at 107–117 Rua de Paris: 25 minutes on foot, or a MOP 30 taxi. It calls itself Macau's only Indian vegetarian restaurant: dosas and thalis, with dinner from 18:00 to 22:30.</p>
+    <p>Staying near the hotel instead? Rua da Felicidade, the red-shuttered street a few minutes away, has noodle houses, jerky stalls and almond-cake shops. Vegetarians there order plain noodles and greens as <b>齋</b>.</p>
+    <div class="meta"><span class="chip cost">≈ MOP 80–120</span><span class="chip">Veg</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">19:45</div><div class="s">
+    <h4>Light Up Macao · the Science Center <span class="zh">光影澳門</span></h4>
+    <p>Macau's winter light festival is on every evening from 18:00 to 22:00 until 10 January. This year it's spread across five districts, none of them in the old town, and the biggest cluster surrounds the cone-shaped Macao Science Center, about 20 minutes' walk east of Woodlands. <i>Mak Mak: Where Imagination Begins</i>, starring Macau's tourism mascot, is projected onto the building, a giant <i>Tipsy Glow Coffee Cup</i> sits on the water beside it, and more pieces line the seawall and the footbridge.</p>
+    <div class="meta"><span class="chip star">Free</span><span class="chip">18:00–22:00</span></div>
+  </div></div>
+
+  <div class="leg"><div class="t">20:20</div><div class="r"><span class="line" style="--l:var(--azul)">Taxi</span> Science Center → Nam Van Lake · ≈ 10 min · two cabs at ≈ MOP 40 each</div></div>
+
+  <div class="stop"><div class="t">20:30</div><div class="s">
+    <h4>Nam Van Lake &amp; Macau Tower <span class="zh">南灣湖</span></h4>
+    <p>The second big cluster rings the lake below the old town: the white tent of the Praia Grande nautical centre, pieces along the lakeside walkway and at Anim'Arte Nam Van, half a dozen more at the Water Activities Centre, and a projection and light show on Macau Tower.</p>
+    <div class="meta"><span class="chip star">Free</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">21:30</div><div class="s">
+    <h4>Barra · <i>Bloobs</i></h4>
+    <p>A laser show by the studio Playmodes in Barra, the peninsula's southern tip, about 20 minutes on foot from the lake. The lights go off at 22:00. From Barra the hotel is a 25–30-minute walk up the Inner Harbour, or a MOP 30 taxi.</p>
+    <div class="meta"><span class="chip star">Free</span><span class="chip">Lights off 22:00</span></div>
+  </div></div>
+
+  <div class="note" style="margin:6px 0 10px"><b>Use the festival's own map</b> at lum.macaotourism.gov.mo: it pins every installation and lists the show times. The installations are on every evening, but the festival's stage shows and workshops run only at weekends and over Christmas, so not on your two nights. <b>Flagging after the flight?</b> Skip Barra, or take two taxis home from the Science Center.</div>
+
+  <div class="addon">
+    <p class="tlabel">You · the long way home</p>
+    <div class="stop"><div class="t">22:00</div><div class="s">
+      <h4>The old streets at night</h4>
+      <p>Let the others take the taxis and walk home from Barra: up the Inner Harbour's old wharves to Ponte 16, through the shuttered shophouses of your own street and the red shutters of Rua da Felicidade, then up to the Ruins of St Paul's, floodlit, with nobody on the steps.</p>
+      <div class="meta"><span class="chip">+ ≈ 4,000 steps</span><span class="chip join">Group can join</span></div>
+    </div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Flagging: take the taxi with the others. Thursday is your biggest Macau day and you're out of the door before 07:00, so keep tonight to an hour.</p>
+      <p><span class="k o">Optional</span>Senado Square's Christmas lights without the crowds, and Yee Shun's double-skin milk pudding on the square if it's still open.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THU 17 · MACAU ================= -->
+<section class="day mac">
+  <div class="dhead">
+    <p class="dnum">Thu 17 Dec <span class="tag">Day 2 · Macau · split by day, together at night · weekday</span></p>
+    <h3>Two forts, Coloane &amp; the Cotai lights<span class="zh">大炮台 · 路環 · 路氹</span></h3>
+    <p class="dsum">You're at Monte Fort's gate when it opens at 07:00, minutes after sunrise, then walk the whole peninsula: Guia Fortress, the old Portuguese quarter, Mandarin's House. The group sleeps in and meets you at the A-Ma Temple. Everyone rides the light rail to Taipa for lunch. In the afternoon you take the Coloane hills while the group does the Cotai resorts; the evening is dinner and Cotai's free shows for all six, and a free shuttle home.</p>
+    <div class="steps"><span class="chip sy">You · ≈ 36,000 steps · 27 km</span><span class="chip sg">Group · ≈ 14,000 steps</span></div>
+  </div>
+
+  <div class="seg">
+    <div class="track you">
+      <p class="tlabel">You · hardcore</p>
+      <div class="stop"><div class="t">07:00</div><div class="s">
+        <h4>Monte Fort at sunrise <span class="zh">大炮台</span></h4>
+        <p>Ten minutes' walk from the hotel. The fort opens at 07:00 and sunrise is at about 06:57, so you get the first light over the whole peninsula from the cannon walls, with nobody else up there.</p>
+        <div class="meta"><span class="chip star">Free</span><span class="chip">Opens 07:00</span></div>
+      </div></div>
+      <div class="stop"><div class="t">07:30</div><div class="s">
+        <h4>The Ruins and Senado, empty</h4>
+        <p>Straight down from the fort, before the tour groups: the steps of St Paul's with nobody on them, <b>Travessa da Paixão</b>, the pink-and-yellow lane beside them, and Senado Square being swept.</p>
+      </div></div>
+      <div class="stop"><div class="t">08:00</div><div class="s">
+        <h4>Across town to Guia Fortress <span class="zh">東望洋炮台</span></h4>
+        <p>Through the painted lanes of the St Lazarus quarter and Lou Lim Ieoc Garden, a Suzhou-style garden that opens at 06:00, then up Guia Hill. The fortress opens at 09:00: a 1622 fort, the first modern lighthouse on the China coast, and the highest view on the peninsula. The chapel opens at 10:00; the lighthouse itself stays shut.</p>
+        <div class="meta"><span class="chip star">Free</span><span class="chip">Fortress opens 09:00</span></div>
+      </div></div>
+      <div class="stop"><div class="t">10:00</div><div class="s">
+        <h4>The southern heritage walk</h4>
+        <p>Back through Senado Square for the small things behind it: the old Senate building's hidden garden and wood-panelled library, <b>Sam Kai Vui Kun</b>'s incense, <b>Lou Kau Mansion</b>'s courtyards and St Dominic's free bell-tower museum. Then south: St Augustine's Square, St Joseph's Seminary church, St Lawrence's and Lilau Square — one UNESCO-listed building after another, down quiet lanes.</p>
+        <div class="meta"><span class="chip star">Free</span></div>
+      </div></div>
+      <div class="stop"><div class="t">11:05</div><div class="s">
+        <h4>Mandarin's House <span class="zh">鄭家大屋</span></h4>
+        <p>A 19th-century courtyard mansion, UNESCO-listed and usually near-empty. It opens at 10:00 and is closed on Wednesdays, which is why it's today. The A-Ma Temple is five minutes on, past the Moorish Barracks.</p>
+        <div class="meta"><span class="chip star">Free</span></div>
+      </div></div>
+      <div class="alt">
+        <p><span class="k b">Backup</span>Cloud at dawn: sleep another hour and start at Lou Lim Ieoc Garden, since Guia doesn't open until 09:00 anyway. Running late: skip Guia and go straight from the Ruins into the southern walk. Rain: the Macau Museum, inside Monte Fort, is indoors and opens at 10:00.</p>
+        <p><span class="k o">Optional</span>Lilau Square's old spring and fountain on the way to Mandarin's House, and the Maritime Museum facing A-Ma Temple if you're early: a few patacas, closed Tuesdays. <b>Penha Hill</b>'s chapel is a 10-minute climb from Lilau Square, for the view over the Inner Harbour.</p>
+      </div>
+    </div>
+    <div class="track grp">
+      <p class="tlabel">The group · chill</p>
+      <div class="stop"><div class="t">09:30</div><div class="s">
+        <h4>Lie in · egg tarts at Margaret's</h4>
+        <p>Margaret's Café e Nata, near Senado Square. It's closed on Wednesdays, so today is the day. Egg tarts, round one.</p>
+        <div class="meta"><span class="chip cost">≈ MOP 12–15 a tart</span></div>
+      </div></div>
+      <div class="leg"><div class="t">10:45</div><div class="r"><span class="line" style="--l:var(--azul)">Bus or taxi</span> Almeida Ribeiro → Barra · ≈ 10 min · bus MOP 6, or two cabs at ≈ MOP 30 each</div></div>
+      <div class="stop"><div class="t">11:00</div><div class="s">
+        <h4>Mandarin's House, then the temple</h4>
+        <p>The courtyard mansion is free and five minutes' walk from the A-Ma Temple, on level streets.</p>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="meet">
+    <div class="t">11:45</div>
+    <div><p class="who">All six</p><h4>A-Ma Temple <span class="zh">媽閣廟</span></h4><p>Built in 1488, before the city. Portuguese sailors asked the name of the place and were told <i>A-Ma-Gau</i>, the bay of A-Ma. Meet in the front courtyard; Barra light-rail station is a few minutes' walk away.</p></div>
+  </div>
+
+  <div class="leg"><div class="t">12:10</div><div class="r"><span class="line" style="--l:var(--azul)">Light rail</span> Barra → Pai Kok · 4 stops · ≈ 12 min · ≈ MOP 8 · tokens from the machines</div></div>
+
+  <div class="stop"><div class="t">12:30</div><div class="s">
+    <h4>Lunch · Taipa Village <span class="zh">氹仔舊城</span></h4>
+    <p>Ten minutes' walk from Pai Kok station. Rua do Cunha hands out free almond-cookie samples all the way down; pork chop buns for the meat-eaters; the mint-green Taipa Houses one street over. <b>Vegetarians:</b> the village has a few Indian restaurants, so make this your main meal of the day; Cotai is thin tonight.</p>
+    <div class="meta"><span class="chip cost">≈ MOP 70–120</span></div>
+  </div></div>
+
+  <div class="seg" style="margin-top:8px">
+    <div class="track you">
+      <p class="tlabel">You · peel off</p>
+      <div class="leg"><div class="t">13:45</div><div class="r"><span class="line" style="--l:var(--azul)">Bus</span> Taipa → Coloane Village · ≈ 20 min · MOP 6</div></div>
+      <div class="stop"><div class="t">14:15</div><div class="s">
+        <h4>Coloane &amp; Lord Stow's <span class="zh">路環</span></h4>
+        <p>The original Macanese egg tart, warm on the sea wall, and the yellow Chapel of St Francis Xavier. Round two of the egg-tart argument, settled.</p>
+        <div class="meta"><span class="chip cost">≈ MOP 12–15 a tart</span></div>
+      </div></div>
+      <div class="stop"><div class="t">15:00</div><div class="s">
+        <h4>Over the Coloane hills to Hac Sa <span class="zh">黑沙</span></h4>
+        <p>Up the Coloane trails to the 20-metre A-Ma statue near the island's summit, then down to Hac Sa's black-sand beach for sunset at about 17:45. Download the route the night before.</p>
+        <div class="meta"><span class="chip star">Free</span><span class="chip">Moderate</span></div>
+      </div></div>
+      <div class="leg"><div class="t">17:50</div><div class="r"><span class="line" style="--l:var(--azul)">Bus</span> Hac Sa → Broadway Macau, Cotai · ≈ 30 min · MOP 6</div></div>
+      <div class="alt">
+        <p><span class="k b">Backup</span>Tired legs or wet trails: skip the hills and take the bus or a ≈ MOP 40 taxi from Coloane Village to Hac Sa for the sunset, or go straight to Cotai and join the others at Galaxy. Long bus queue at Hac Sa: a taxi to Broadway is about MOP 60–80.</p>
+        <p><span class="k o">Optional</span>Macau's giant pandas in Seac Pai Van Park, on the way to Coloane: MOP 10, open 10:00–13:00 and 14:00–17:00, closed Mondays. Go there first and cut the hill walk short. In Coloane Village, Tam Kong Temple keeps a dragon boat carved from a whale bone.</p>
+      </div>
+    </div>
+    <div class="track grp">
+      <p class="tlabel">The group · stay put</p>
+      <div class="stop"><div class="t">14:00</div><div class="s">
+        <h4>The Venetian, Parisian &amp; Londoner</h4>
+        <p>About 15 minutes on foot from the Taipa Houses. Indoor canals under a painted sky, a half-size Eiffel Tower, a mock London. All linked indoors: absurd, air-conditioned, free to wander.</p>
+      </div></div>
+      <div class="stop"><div class="t">17:15</div><div class="s">
+        <h4>Galaxy's Diamond Show</h4>
+        <p>A giant diamond rises out of a fountain in Galaxy's lobby. Broadway Food Street is next door.</p>
+        <div class="meta"><span class="chip star">Free</span></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="meet">
+    <div class="t">18:30</div>
+    <div><p class="who">All six</p><h4>Dinner · Broadway Food Street</h4><p>Beside Galaxy: a lane of local stalls and the cheapest eating in Cotai. Vegetarians: look for noodles and greens, or ask at Goa Nights in Broadway, which serves Goan and Indian food.</p></div>
+  </div>
+
+  <div class="stop"><div class="t">20:00</div><div class="s">
+    <h4>Wynn Palace fountain &amp; SkyCab</h4>
+    <p>The Performance Lake's fountain show runs every 20–30 minutes after dark, and the SkyCab gondola floats over it for free; listings give its weeknight hours as 16:00 to 22:00. MGM Cotai's Spectacle, an atrium that is one enormous LED screen, is next door. From Broadway it's a 30-minute walk down the Strip past the Venetian and the Parisian's lit tower, or two taxis at about MOP 35 each.</p>
+    <div class="meta"><span class="chip star">Free</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">21:00</div><div class="s">
+    <h4>Home on Wynn's free shuttle, via the last lights</h4>
+    <p>Wynn Palace to Wynn Macau on the peninsula, every 15–20 minutes until 22:00, about 25 minutes. It boards at Wynn Palace's south entrance. Catch one by 21:00 and you're off by about 21:30, with time for one of two free sights before 22:00: Light Up Macao's ZAPE installations, about ten minutes' walk away between Rua de Cantão and Rua de Pequim, or the last rise of Wynn Macau's Tree of Prosperity out of the atrium floor at 22:00.</p>
+    <p>Then it's a 20-minute walk home, past the <b>Grand Lisboa</b>'s free lobby of antiques and huge gemstones. Gaming floors are 21 and over and need your physical passport; everything else is open to everyone.</p>
+    <div class="meta"><span class="chip star">Free</span><span class="chip">Last shuttle 22:00</span><span class="chip">Lights off 22:00</span></div>
+  </div></div>
+
+  <div class="note" style="margin:6px 0 0"><b>Missed the last shuttle?</b> The light rail runs from Cotai East, beside Wynn Palace, to Barra until 23:15 for about MOP 10–12; from Barra it's a short bus or taxi, or a 25-minute walk. A taxi all the way is roughly MOP 90–110 a cab.</div>
+</section>
+
+<!-- ================= FRI 18 ================= -->
+<section class="day">
+  <div class="dhead">
+    <p class="dnum">Fri 18 Dec <span class="tag">Day 3 · Macau → Hong Kong · together · weekday</span></p>
+    <h3>Back to the harbour<span class="zh">維港</span></h3>
+    <p class="dsum">A slow Macau morning, the bridge back, and bags down on Nathan Road by early afternoon. Then the first Hong Kong evening, on the Island side: the Star Ferry across, sunset on the Wan Chai waterfront, the Symphony of Lights from across the water, and Lee Tung Avenue's Christmas street. Kowloon at night is yours alone afterwards.</p>
+    <div class="steps"><span class="chip sg">All · ≈ 12,000 steps</span><span class="chip sy">You · ≈ 27,000 with dawn, the afternoon loop and the night walk</span></div>
+  </div>
+
+  <div class="addon">
+    <p class="tlabel">You · at dawn</p>
+    <div class="stop"><div class="t">06:45</div><div class="s">
+      <h4>Camões Garden, the Three Lamps &amp; the Red Market</h4>
+      <p>Camões Garden is five minutes from the hotel and open from 06:00: banyans, tai chi, and old men airing their songbirds. Then north through the Three Lamps district to the Red Market, a 1936 art deco market hall, as the stalls get going. On the way back, the <b>Old Protestant Cemetery</b> beside Camões Garden opens around 08:30, and <b>Hong Kung Temple</b> is a few steps from the hotel.</p>
+    </div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Raining, or wrecked after Thursday: sleep. Breakfast at 09:00 is the only fixed point.</p>
+      <p><span class="k o">Optional</span>Kun Iam Temple, 15 minutes north-east of the Red Market, where the first treaty between the US and China was signed in 1844; and St Anthony's Church at Camões Garden's gate on the way back.</p>
+    </div>
+  </div>
+
+  <div class="meet">
+    <div class="t">09:00</div>
+    <div><p class="who">All six</p><h4>Breakfast, then check out</h4><p>A Macanese café near the hotel for milk tea, serradura and egg tarts. Spend your patacas: Hong Kong won't take them.</p></div>
+  </div>
+
+  <div class="leg"><div class="t">10:15</div><div class="r"><span class="line" style="--l:var(--azul)">Taxi</span> Hong Thai Hotel → Macau Port · ≈ 20 min · two cabs at ≈ MOP 80 each · or bus 101X from Ferreira do Amaral</div></div>
+  <div class="leg"><div class="t">10:45</div><div class="r"><span class="line" style="--l:var(--azul)">Bridge shuttle</span> Macau Port → Hong Kong Port · 40–45 min · MOP 65 or HK$65, and cash is surest at the counter · every few minutes</div></div>
+
+  <div class="stop"><div class="t">11:40</div><div class="s">
+    <h4>Hong Kong immigration, then cash</h4>
+    <p>This is your first entry into Hong Kong, so have the Pre-arrival Registration slips out with the passports. Then, before the bus, withdraw Hong Kong dollars at the Bank of China or Hang Seng ATM on the ground floor of the arrival hall. HK$700–800 in cash covers your frugal four days, Octopus card included, with everything else on the card; the others may want HK$800–1,000.</p>
+    <div class="meta"><span class="chip cost">ATM · Bank of China or Hang Seng</span></div>
+  </div></div>
+
+  <div class="leg"><div class="t">12:00</div><div class="r"><span class="line">Airport bus A21</span> Hong Kong Port → Nathan Road, Tsim Sha Tsui · ≈ 55 min · HK$34.60 · tap a contactless Visa or Mastercard, or pay exact cash</div></div>
+
+  <div class="note" style="margin:6px 0 10px"><b>Bridge or ferry.</b> TurboJet still sails from Macau's Outer Harbour, a 10-minute taxi from the hotel, to Sheung Wan about every half hour. It takes an hour and costs HK$194 on a weekday, then it's a short MTR ride under the harbour. That's about 45 minutes quicker than the bridge and roughly HK$100 a head dearer. There is no ferry from Macau to Tsim Sha Tsui.</div>
+
+  <div class="stop"><div class="t">13:00</div><div class="s">
+    <h4>Bags down at Hop Inn · lunch next door</h4>
+    <p>Hop Inn on Nathan Road is in <b>Mirador Mansion, 58 Nathan Road</b>. Listings put the check-in desk at Flat C2 on the 13th floor, with check-in from 15:00. Confirm both in your booking email, and email them ahead so someone is there to take bags at 13:00. Lunch is a vegetarian thali in the Mirador or Chungking canteens.</p>
+    <div class="meta"><span class="chip cost">HK$50–80</span><span class="chip">Veg</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">14:15</div><div class="s">
+    <h4>Octopus cards</h4>
+    <p>Buy six at the customer service centre in Tsim Sha Tsui MTR station, HK$150 each in cash: HK$100 to spend and a HK$50 deposit. Ask for the standard adult card; the souvenir versions can't be refunded. Tap it on the MTR, buses, trams, ferries, at 7-Eleven and at the races. Refunds happen only at MTR customer service centres: the deposit and balance come back, minus about HK$11 within 90 days.</p>
+    <div class="meta"><span class="chip cost">Octopus HK$150 incl. HK$50 deposit</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">15:00</div><div class="s">
+    <h4>Check in · an hour off</h4>
+    <p>Rooms open at 15:00. After two border crossings in three days, a short rest before the evening.</p>
+  </div></div>
+
+  <div class="addon">
+    <p class="tlabel">You · instead of the hour off</p>
+    <div class="stop"><div class="t">15:05</div><div class="s">
+      <h4>Signal Hill, the Museum of Art &amp; Ocean Terminal Deck</h4>
+      <p>Eight minutes to <b>Signal Hill Garden</b>, a hidden hilltop with a 1907 time-ball tower; down to the <b>Hong Kong Museum of Art</b> for its free permanent galleries and harbour windows; then west past the pier to <b>Ocean Terminal Deck</b>, free, with the harbour on three sides. Meet the others at the Star Ferry pier at 16:30, with egg waffles from <b>Mammy Pancake</b> on the pier.</p>
+      <div class="meta"><span class="chip star">Free</span><span class="chip">+ ≈ 4,000 steps</span></div>
+    </div></div>
+  </div>
+
+  <div class="leg"><div class="t">16:30</div><div class="r"><span class="line">Star Ferry</span> Tsim Sha Tsui → Wan Chai · ≈ 10 min · ≈ HK$5</div></div>
+
+  <div class="stop"><div class="t">16:45</div><div class="s">
+    <h4>Sunset on the Wan Chai waterfront <span class="zh">金紫荊廣場</span></h4>
+    <p>Walk the harbourfront promenade to Golden Bauhinia Square. Sunset is around 17:45, with the whole Kowloon skyline across the water.</p>
+    <div class="meta"><span class="chip star">Free</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">18:30</div><div class="s">
+    <h4>Dinner in Wan Chai <span class="zh">灣仔</span></h4>
+    <p>Kam's Roast Goose on Hennessy Road for Michelin-starred roast goose at under HK$200, or the cheap noodle shops and cha chaan teng on the side streets. Vegetarians: plain noodles and greens, ordered as <b>齋</b>.</p>
+    <div class="meta"><span class="chip cost">HK$50–200</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">19:50</div><div class="s">
+    <h4>Symphony of Lights from the Island side</h4>
+    <p>Back on the waterfront for the 20:00 show. From here the Kowloon towers light up in front of you, with a fraction of the Tsim Sha Tsui crowd.</p>
+    <div class="meta"><span class="chip star">Free · 20:00 nightly</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">20:20</div><div class="s">
+    <h4>Lee Tung Avenue's Christmas lights</h4>
+    <p>Usually one of the prettiest Christmas streets in the city. Ride the HK$3 tram a few stops along Hennessy Road if anyone has energy left.</p>
+    <div class="meta"><span class="chip star">Free</span></div>
+  </div></div>
+
+  <div class="leg"><div class="t">21:15</div><div class="r"><span class="line" style="--l:var(--mtr-tw)">MTR</span> Wan Chai → Admiralty → Tsim Sha Tsui · ≈ 15 min</div></div>
+
+  <div class="addon">
+    <p class="tlabel">You · Kowloon at night, alone</p>
+    <div class="stop"><div class="t">21:45</div><div class="s">
+      <h4>The Tsim Sha Tsui promenade &amp; Avenue of Stars</h4>
+      <p>Down Nathan Road past the <b>Peninsula</b>'s Christmas facade, then the harbour front after the crowds thin: the Clock Tower, the Bruce Lee statue, WinterFest's Christmas lights round the Cultural Centre, and 1881 Heritage's Christmas display lit up.</p>
+      <div class="meta"><span class="chip star">Free</span></div>
+    </div></div>
+    <div class="stop"><div class="t">22:30</div><div class="s">
+      <h4>Temple Street Night Market <span class="zh">廟街</span></h4>
+      <p>Where the <i>God of Cookery</i> stall scenes were shot. Egg waffles and tofu pudding, vegetarian by default.</p>
+    </div></div>
+    <div class="stop"><div class="t">23:30</div><div class="s">
+      <h4>Mong Kok at midnight <span class="zh">旺角</span></h4>
+      <p>North up Nathan Road: Ladies' Market winding down, the Sai Yeung Choi Street buskers, trainer shops on Fa Yuen Street, neon on every side. On the way back, Yau Ma Tei's fruit market is at its busiest after midnight.</p>
+      <div class="meta"><span class="chip">+ ≈ 9,000 steps</span></div>
+    </div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Rain, or sore legs after the move: stop after Temple Street, 15–20 minutes' walk or one MTR stop from Mirador. If Mong Kok runs late, the last trains back leave at about 00:50.</p>
+      <p><span class="k o">Optional</span>Kowloon Park on the way out, open until midnight; Kai Kai Dessert's sweet soups in Jordan, on the way to Temple Street; samosas and chai in Chungking Mansions on the way home. Longer: walk 25 minutes west along the harbour to <b>West Kowloon Art Park</b> for the widest view of the Island skyline, then up Austin Road to Temple Street. And if you're still going at the end, a nightcap on <b>Knutsford Terrace</b>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SAT 19 ================= -->
+<section class="day">
+  <div class="dhead">
+    <p class="dnum">Sat 19 Dec <span class="tag">Day 4 · your dawn ridge · together from lunch · weekend</span></p>
+    <h3>Ridge at dawn, Peak at dusk<span class="zh">龍脊 · 山頂 · 中環</span></h3>
+    <p class="dsum">You take the Monster Building at blue hour and the Dragon's Back ridge at sunrise, and reach Stephen Chow's village while the others sleep. The group starts slowly in Central's old lanes. Everyone meets for vegetarian dim sum; then you walk Tai Kwun, Hollywood Road and Sheung Wan while the others take the park, and all six meet again for sunset on Lugard Road, eats at a dai pai dong, walks through WinterFest's Christmas town and ends in Lan Kwai Fong on a Saturday night.</p>
+    <div class="steps"><span class="chip sy">You · ≈ 38,000 steps · 27 km</span><span class="chip sg">Group · ≈ 15,000 steps</span></div>
+  </div>
+
+  <div class="seg">
+    <div class="track you">
+      <p class="tlabel">You · hardcore</p>
+      <div class="leg"><div class="t">06:04</div><div class="r"><span class="line" style="--l:var(--mtr-is)">MTR</span> First train · TST → Admiralty → Quarry Bay · 25 min</div></div>
+      <div class="stop"><div class="t">06:30</div><div class="s">
+        <h4>Monster Building at blue hour <span class="zh">益發大廈</span></h4>
+        <p>The stacked courtyard from <i>Transformers</i>, in the half-light before sunrise. It's private housing and residents object to tourists, so be brief and silent, and leave the tripod at home.</p>
+      </div></div>
+      <div class="stop"><div class="t">06:55</div><div class="s">
+        <h4>North Point Government Offices · <i>Infernal Affairs</i></h4>
+        <p>One stop back west: the rooftop of the film's final confrontation. The roof is closed, so it's a two-minute look from the street. Optional.</p>
+      </div></div>
+      <div class="leg"><div class="t">07:05</div><div class="r"><span class="line" style="--l:var(--mtr-is)">MTR</span> North Point → Shau Kei Wan, then bus 9 along Shek O Road to To Tei Wan</div></div>
+      <div class="stop"><div class="t">07:40</div><div class="s">
+        <h4>Dragon's Back <span class="zh">龍脊</span></h4>
+        <p>About 8.5 km along a saddle ridge in low early light, the South China Sea on one side. Two and a half hours at your pace.</p>
+        <div class="meta"><span class="chip star">Free</span><span class="chip">1.5 L water</span></div>
+      </div></div>
+      <div class="stop"><div class="t">10:00</div><div class="s">
+        <h4>Big Wave Bay → Shek O Village <span class="zh">石澳村</span></h4>
+        <p>Noodles at a beach shack, then 25 minutes on foot to the village where <i>King of Comedy</i> was set.</p>
+      </div></div>
+      <div class="leg"><div class="t">11:00</div><div class="r"><span class="line">Bus 9</span> + <span class="line" style="--l:var(--mtr-is)">MTR</span> Shek O → Shau Kei Wan → Causeway Bay · ≈ 45 min</div></div>
+      <div class="stop"><div class="t">11:45</div><div class="s">
+        <h4>Villain hitting under the Canal Road flyover <span class="zh">打小人</span></h4>
+        <p>Beneath the flyover at Bowrington, Causeway Bay, old women beat paper effigies of people's enemies with a shoe. Watching is free; a session of your own costs roughly HK$50–100. Then ten minutes west to old Wan Chai.</p>
+      </div></div>
+      <div class="stop"><div class="t">12:10</div><div class="s">
+        <h4>Old Wan Chai <span class="zh">灣仔</span></h4>
+        <p>The cobalt Blue House and the Pak Tai Temple, then a 20-minute walk west to Hong Kong Park.</p>
+      </div></div>
+      <div class="alt">
+        <p><span class="k b">Backup</span>Overslept or missed the 06:04: skip the Monster Building and go straight to Shau Kei Wan for bus 9; the ridge is still quiet before 09:00. Low cloud or rain: the ridge's mud steps get slippery and the view's gone, so sleep in and join the group in Central's lanes, or do M+ in West Kowloon from 10:00.</p>
+        <p><span class="k o">Optional</span>The footbridge from Shek O beach to the little headland island of Tai Tau Chau, ten minutes from the village, for open sea on three sides. A December swim at Big Wave Bay if you're brave. <b>Or swap Causeway Bay and old Wan Chai for the south side:</b> a taxi from Shek O to Stanley (≈ 20 min, ≈ HK$110), Murray House and Stanley Market, then bus 6 or 6X past Repulse Bay's Tin Hau and Kwun Yum statues and beach to Central for 13:00. It's tight. The Aberdeen sampans would replace Repulse Bay, not add to it, and the Blue House then moves to Friday night, five minutes from Lee Tung Avenue.</p>
+      </div>
+    </div>
+    <div class="track grp">
+      <p class="tlabel">The group · chill</p>
+      <div class="stop"><div class="t">09:30</div><div class="s">
+        <h4>Lie in, cheap breakfast</h4>
+        <p>A cha chaan teng set breakfast — milk tea, toast, eggs — runs about HK$40.</p>
+      </div></div>
+      <div class="leg"><div class="t">10:30</div><div class="r"><span class="line" style="--l:var(--mtr-tw)">MTR</span> TST → Central · 5 min</div></div>
+      <div class="stop"><div class="t">10:45</div><div class="s">
+        <h4>Central's old lanes</h4>
+        <p><b>Man Mo Temple</b> (1847, incense coils hanging from the roof), Tai Ping Shan's small streets, <b>PMQ</b> design studios, the <b>Mid-Levels escalator</b> — running uphill after 10:00 — and <b>Tai Kwun</b>, the former police station and prison.</p>
+        <div class="meta"><span class="chip star">All free</span></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="meet">
+    <div class="t">13:00</div>
+    <div><p class="who">All six</p><h4>Vegetarian dim sum · Lock Cha Tea House <span class="zh">樂茶軒</span></h4><p>In Hong Kong Park: vegetarian dim sum with proper tea, the one yum cha where nobody has to ask about lard. Phone ahead from Macau (+852 2801 7177) about a table for six. Listings disagree on whether it takes bookings; if it doesn't, arrive by 12:45.</p></div>
+  </div>
+
+  <div class="stop"><div class="t">14:30</div><div class="s">
+    <h4>Hong Kong Park &amp; the Edward Youde Aviary</h4>
+    <p>A walk-through rainforest aviary suspended among the trees, in the middle of the financial district. Then a 20-minute walk down to Central.</p>
+    <div class="meta"><span class="chip star">Free</span></div>
+  </div></div>
+
+  <div class="addon">
+    <p class="tlabel">You · Hollywood Road and Sheung Wan, back for sunset</p>
+    <div class="stop"><div class="t">14:00</div><div class="s">
+      <h4>The Zoological and Botanical Gardens</h4>
+      <p>Ten minutes uphill from Lock Cha: Hong Kong's oldest park, with orangutans and flamingos, free.</p>
+    </div></div>
+    <div class="stop"><div class="t">14:40</div><div class="s">
+      <h4>Tai Kwun, PMQ &amp; an egg tart</h4>
+      <p>Down to <b>Tai Kwun</b>, the old Central Police Station and prison, free to wander; up to <b>PMQ</b>'s design studios in the old police married quarters; then <b>Graham Street</b>'s market and a warm egg tart from <b>Tai Cheong Bakery</b> on Lyndhurst Terrace. <b>Luk Yu Tea House</b>'s 1930s room is round the corner on Stanley Street if you want to look in.</p>
+      <div class="meta"><span class="chip star">Free</span><span class="chip cost">Egg tart ≈ HK$12</span></div>
+    </div></div>
+    <div class="stop"><div class="t">15:30</div><div class="s">
+      <h4>Hollywood Road to Sheung Wan <span class="zh">文武廟</span></h4>
+      <p><b>Man Mo Temple</b> under its giant incense coils; the curio stalls of <b>Upper Lascar Row</b>; the chop carvers of <b>Man Wa Lane</b>, where a seal with your name is the most personal souvenir in the city (agree the price first); and the dried seafood and herbal shops of <b>Ko Shing Street</b>.</p>
+      <div class="meta"><span class="chip star">Free to wander</span></div>
+    </div></div>
+    <div class="stop"><div class="t">16:15</div><div class="s">
+      <h4>Guangdong Investment Tower · <i>Infernal Affairs</i></h4>
+      <p>The lift lobby from the film, on Connaught Road near Sheung Wan station. You can walk in and look.</p>
+    </div></div>
+    <div class="leg"><div class="t">16:35</div><div class="r"><span class="line">Green minibus 1</span> Hong Kong Station → The Peak · 20 min · HK$11.80 · meet the others on Lugard Road by about 17:30</div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Running late: skip the gardens and Ko Shing Street, and be on the minibus by 16:45; sunset is about 17:45.</p>
+      <p><span class="k o">Optional</span>After sunset, the free rooftop deck of the <b>Peak Galleria</b>, beside the minibus stop.</p>
+    </div>
+  </div>
+
+  <div class="leg"><div class="t">16:00</div><div class="r"><span class="line">Green minibus 1</span> Hong Kong Station → The Peak · 20 min · ≈ HK$12 · expect a weekend queue</div></div>
+
+  <div class="note" style="margin:6px 0 10px"><b>Skip the Peak Tram and Sky Terrace 428.</b> The minibus costs a fraction of the tram, and the Lugard Road view is free and better than the paid deck. <b>Saves about HK$140 a person.</b></div>
+
+  <div class="stop"><div class="t">16:30</div><div class="s">
+    <h4>Lugard Road at sunset <span class="zh">盧吉道</span></h4>
+    <p>3.5 km, flat and free: the best skyline view in Hong Kong, and easy enough for everyone. Reach the western end for sunset at about 17:45 and stay while the towers light up.</p>
+    <div class="meta"><span class="chip star">Free</span><span class="chip">Sunset ≈ 17:45</span></div>
+  </div></div>
+
+  <div class="leg"><div class="t">18:30</div><div class="r"><span class="line">Green minibus 1</span> The Peak → Central · expect a queue · or bus 15</div></div>
+
+  <div class="stop"><div class="t">19:00</div><div class="s">
+    <h4>Dinner at a dai pai dong <span class="zh">大牌檔</span></h4>
+    <p>Central still has a handful of licensed open-air stalls in the lanes around Stanley and Graham Streets: folding tables, plastic stools, woks on full flame, and one of the few places that seats six without a booking. <b>Vegetarians:</b> greens and plain noodles, ordered as <b>齋</b>; Lock Cha at lunch is the day's proper vegetarian meal.</p>
+    <div class="meta"><span class="chip cost">≈ HK$60–90</span><span class="chip">Cash</span></div>
+  </div></div>
+
+  <div class="stop"><div class="t">20:15</div><div class="s">
+    <h4>WinterFest's Christmas Town · Statue Square <span class="zh">皇后像廣場</span></h4>
+    <p>Hong Kong WinterFest fills Statue Square Gardens with a Christmas town: a 22-metre tree with a 360° light-and-sound show, ringed by wooden chalets. It's lit from 18:00 to 23:00 and free to walk in: Central MTR Exit K, or ten minutes downhill from the dai pai dong.</p>
+    <div class="meta"><span class="chip star">Free</span><span class="chip">18:00–23:00</span></div>
+  </div></div>
+
+  <div class="addon">
+    <p class="tlabel">You · ten minutes on the way</p>
+    <div class="stop"><div class="t">20:45</div><div class="s">
+      <h4>Two IFC from the IFC rooftop</h4>
+      <p>Five minutes from Statue Square, the free rooftop garden of the IFC mall looks straight up at Two IFC, the tower Batman leaps from in <i>The Dark Knight</i>, and out over the harbour. It's usually open into the evening. Then up to Lan Kwai Fong.</p>
+      <div class="meta"><span class="chip star">Free</span></div>
+    </div></div>
+  </div>
+
+  <div class="stop"><div class="t">21:00</div><div class="s">
+    <h4>Saturday night, Lan Kwai Fong <span class="zh">蘭桂坊</span></h4>
+    <p>Hong Kong's party streets at their Saturday peak, full of Christmas crowds. Bar prices hurt, so the budget move is the local one: buy a drink at the 7-Eleven and join the crowd on the street. The non-drinkers get the best people-watching in the city for free.</p>
+    <div class="meta"><span class="chip star">Free to walk</span><span class="chip join">Group favourite</span></div>
+  </div></div>
+
+    <div class="addon">
+    <p class="tlabel">You · optional, before the last train</p>
+    <div class="stop"><div class="t">22:30</div><div class="s">
+      <h4>The Mid-Levels Escalator <span class="zh">中環至半山自動扶梯</span></h4>
+      <p>Five minutes from Lan Kwai Fong: 800 metres of covered outdoor escalators climbing past bars and stacked flats, the ones that run past Cop 663's flat in <i>Chungking Express</i>. They go uphill until midnight. Ride to the top, walk back down, and catch the MTR from Central before about 00:50.</p>
+      <div class="meta"><span class="chip star">Free</span><span class="chip join">Group can join</span></div>
+    </div></div>
+  </div>
+
+<div class="leg"><div class="t">23:00</div><div class="r"><span class="line" style="--l:var(--mtr-tw)">MTR</span> Central → Tsim Sha Tsui · 5 min · last trains run until about 00:50</div></div>
+</section>
+
+<!-- ================= SUN 20 ================= -->
+<section class="day">
+  <div class="dhead">
+    <p class="dnum">Sun 20 Dec <span class="tag">Day 5 · split day · race day at Sha Tin · weekend</span></p>
+    <h3>Lion Rock to Sham Shui Po<span class="zh">獅子山 · 沙田 · 深水埗</span></h3>
+    <p class="dsum">Your biggest day: a summit at sunrise, temples and gardens, a monastery of ten thousand Buddhas, three markets and the grittiest neighbourhood in Kowloon, ending in an arthouse cinema. The group does two Hong Kong rituals: Sunday yum cha, then an afternoon at the races, HK$10 at Sha Tin. You drop in between monasteries.</p>
+    <div class="steps"><span class="chip sy">You · ≈ 35,000 steps · 25 km</span><span class="chip sg">Group · ≈ 10,000 steps</span></div>
+  </div>
+
+  <div class="seg">
+    <div class="track you">
+      <p class="tlabel">You · hardcore</p>
+      <div class="leg"><div class="t">06:11</div><div class="r"><span class="line" style="--l:var(--mtr-kt)">MTR</span> First train · TST → Prince Edward → Wong Tai Sin · 20 min</div></div>
+      <div class="stop"><div class="t">07:40</div><div class="s">
+        <h4>Lion Rock summit <span class="zh">獅子山</span></h4>
+        <p>From the station, up through Lion Rock Park and steep stone steps: a bit over an hour, the first part in the dark, so take a headlamp and download the route the night before. The first train gets you up shortly after sunrise, with the whole Kowloon peninsula in low gold light.</p>
+        <p><b>Want the sunrise itself?</b> The MTR doesn't run early enough. A taxi from Nathan Road to Lion Rock Park at about 05:45 costs roughly HK$100 and puts you on top by 07:00.</p>
+        <div class="meta"><span class="chip star">Free by MTR</span><span class="chip">Strenuous</span></div>
+      </div></div>
+      <div class="stop"><div class="t">08:45</div><div class="s">
+        <h4>Wong Tai Sin Temple <span class="zh">黃大仙祠</span></h4>
+        <p>At the foot of the hill, before the Sunday crowds. Shake the fortune sticks.</p>
+      </div></div>
+      <div class="stop"><div class="t">09:30</div><div class="s">
+        <h4>Chi Lin Nunnery · Nan Lian Garden <span class="zh">志蓮淨苑</span></h4>
+        <p>One stop on. A Tang-style monastery built without a single nail, behind a garden of rock, water and pine.</p>
+        <div class="meta"><span class="chip star">Free</span></div>
+      </div></div>
+      <div class="stop"><div class="t">10:30</div><div class="s">
+        <h4>Choi Hung Estate's rainbow <span class="zh">彩虹邨</span></h4>
+        <p>One MTR stop east: the 1960s estate's rainbow-painted blocks around a rooftop basketball court. People live here, so keep it quiet and quick.</p>
+        <div class="meta"><span class="chip star">Free</span></div>
+      </div></div>
+      <div class="leg"><div class="t">10:55</div><div class="r"><span class="line" style="--l:var(--mtr-tm)">MTR</span> Choi Hung → Diamond Hill → Tai Wai → Sha Tin · 20 min</div></div>
+      <div class="stop"><div class="t">11:20</div><div class="s">
+        <h4>Ten Thousand Buddhas Monastery <span class="zh">萬佛寺</span></h4>
+        <p>Four hundred-odd steps up a hillside lined with golden arhats, every face different. The opening of <i>Infernal Affairs</i>.</p>
+        <div class="meta"><span class="chip star">Free</span></div>
+      </div></div>
+      <div class="leg"><div class="t">12:30</div><div class="r"><span class="line" style="--l:var(--mtr-er)">East Rail</span> Sha Tin → Racecourse · a few minutes · trains stop there only on race days</div></div>
+      <div class="alt">
+        <p><span class="k b">Backup</span>Low cloud or rain on MyObservatory the night before: skip Lion Rock, sleep an hour and start at Wong Tai Sin at 08:00. Knees gone after the summit: drop the Ten Thousand Buddhas' 400-odd steps and take it easy before the races. Proper rain: the <b>Hong Kong Heritage Museum</b> by Che Kung Temple station is indoors and opens at 10:00.</p>
+        <p><span class="k o">Optional</span>Che Kung Temple, one stop from Tai Wai on the Tuen Ma line and open from 07:00: a giant statue of the general and brass fortune windmills to spin. For lunch, racecourse food is mostly meat, so eat at the food court in New Town Plaza, joined to Sha Tin station, before the 12:30 train. <b>Chi Lin Vegetarian</b>, under the waterfall in Nan Lian Garden, does a proper sit-down vegetarian lunch, but it opens late morning, so it only works if you drop the Ten Thousand Buddhas. Or swap those for <b>Tsz Shan Monastery</b>'s 76-metre white Guanyin in Tai Po: free, but by online booking only.</p>
+      </div>
+    </div>
+    <div class="track grp">
+      <p class="tlabel">The group · chill</p>
+      <div class="stop"><div class="t">10:00</div><div class="s">
+        <h4>Sunday yum cha</h4>
+        <p>Hong Kong's weekend family ritual. One Dim Sum in Prince Edward is cheap and Michelin-listed; arrive early or queue. Vegetarians: rice rolls and greens, ordered as <b>齋</b>.</p>
+        <div class="meta"><span class="chip cost">≈ HK$80–100</span></div>
+      </div></div>
+      <div class="leg"><div class="t">12:00</div><div class="r"><span class="line" style="--l:var(--mtr-er)">East Rail</span> Mong Kok East → Racecourse · ≈ 20 min</div></div>
+    </div>
+  </div>
+
+  <div class="meet">
+    <div class="t">12:45</div>
+    <div><p class="who">All six</p><h4>An afternoon at the races · Sha Tin Racecourse <span class="zh">沙田馬場</span></h4><p>The Jockey Club's official fixture list has a ten-race day meeting at Sha Tin on Sunday 20 December. The public stands cost HK$10 by Octopus, and on some race days visitors get in free through the Tourist Channel with a passport, so bring yours. You must be 18 or over. The first race is usually around 12:30 or 13:00 and the gates open two hours before it; the race card with exact times goes up on hkjc.com a few days ahead. A HK$10 bet is the cheapest thrill in Hong Kong. You stay for two or three races; the group stays as long as it likes.</p></div>
+  </div>
+
+  <div class="note" style="margin:6px 0 10px"><b>If the meeting is off.</b> It's on the official fixture list, so that's unlikely. The group swaps the races for Mong Kok's markets and a massage, and all six meet for lunch at Langham Place, Mong Kok, at 13:00 instead.</div>
+
+  <div class="seg">
+    <div class="track you">
+      <p class="tlabel">You · hardcore</p>
+      <div class="leg"><div class="t">14:15</div><div class="r"><span class="line" style="--l:var(--mtr-tm)">MTR</span> Racecourse → Tai Wai → Sung Wong Toi · ≈ 30 min</div></div>
+      <div class="stop"><div class="t">14:45</div><div class="s">
+        <h4>Kowloon Walled City Park <span class="zh">九龍寨城</span></h4>
+        <p>Once 33,000 people in a lawless block of towers; now a quiet garden round the old magistrate's yamen. Ten minutes on foot from the station.</p>
+        <div class="meta"><span class="chip star">Free</span></div>
+      </div></div>
+      <div class="stop"><div class="t">15:45</div><div class="s">
+        <h4>Prince Edward's three markets</h4>
+        <p>The Bird Garden, the Flower Market, and the Goldfish Market with fish hanging in bags on the shopfronts. Then a pineapple bun at <b>Kam Wah Café</b> on Bute Street, one of the city's famous ones; ask about lard in the crust.</p>
+      </div></div>
+      <div class="stop"><div class="t">17:00</div><div class="s">
+        <h4>Sham Shui Po <span class="zh">深水埗</span></h4>
+        <p>Apliu Street's flea market at its busiest on a Sunday, the fabric lanes, tofu pudding at Kung Wo Beancurd Factory. The atmosphere <i>Kung Fu Hustle</i> recreated on a set.</p>
+      </div></div>
+      <div class="alt">
+        <p><span class="k b">Backup</span>Running late from the races: drop the Walled City and go straight to Prince Edward; the Bird Garden shuts at 20:00, Sham Shui Po's lanes later still. If the meeting is off, meet the group at Langham Place at 13:00 and do this afternoon from there: Prince Edward is one stop on.</p>
+        <p><span class="k o">Optional</span>Golden Computer Arcade for cheap cables and gadgets, and Hop Yik Tai's rice rolls on Kweilin Street, from the cheap-eats list, if they haven't sold out.</p>
+      </div>
+    </div>
+    <div class="track grp">
+      <p class="tlabel">The group · chill</p>
+      <div class="stop"><div class="t">13:00</div><div class="s">
+        <h4>The races, at your pace</h4>
+        <p>Watch the horses parade before each race, eat at the course's food stalls, and leave whenever you like; the last races finish around dusk.</p>
+        <div class="meta"><span class="chip cost">HK$10, or free with a passport</span></div>
+      </div></div>
+      <div class="leg"><div class="t">16:30</div><div class="r"><span class="line" style="--l:var(--mtr-er)">East Rail</span> Racecourse → East Tsim Sha Tsui · ≈ 30 min</div></div>
+      <div class="stop"><div class="t">17:15</div><div class="s">
+        <h4>Foot massage, or the K11 rooftop</h4>
+        <p>Fifty minutes of foot massage for roughly HK$200–300, or Harbour City's Christmas shopping and the K11 Musea rooftop at sunset.</p>
+        <div class="meta"><span class="chip cost">≈ HK$250</span></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="meet">
+    <div class="t">19:00</div>
+    <div><p class="who">All six</p><h4>Dinner · Sham Shui Po <span class="zh">深水埗</span></h4><p>Meet at Dragon Centre on Yen Chow Street. The cheapest eating in the city: noodle shops, two-dish rice, and Kung Wo's tofu pudding if it hasn't sold out. Then it's five MTR stops home.</p></div>
+  </div>
+
+  <div class="addon">
+    <p class="tlabel">You · your night</p>
+    <div class="leg"><div class="t">20:15</div><div class="r"><span class="line">On foot</span> Sham Shui Po → Yau Ma Tei down Shanghai Street, past its old kitchenware shops · ≈ 35 min</div></div>
+    <div class="stop"><div class="t">21:00</div><div class="s">
+      <h4>Broadway Cinematheque <span class="zh">百老匯電影中心</span></h4>
+      <p>Whatever independent film is showing; see the box at the top of the page. Coffee first at <b>Kubrick</b>, the bookshop-café next door.</p>
+      <div class="meta"><span class="chip cost">≈ HK$80</span></div>
+    </div></div>
+    <div class="stop"><div class="t">23:00</div><div class="s">
+      <h4>Temple Street after the film</h4>
+      <p>Three minutes away. Clay pot rice or egg waffles as the stalls wind down.</p>
+    </div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Nothing on Broadway's programme appeals, or it's sold out: Mong Kok's markets, if you skipped them on Friday. Too tired for a film after 33,000 steps: take the MTR home straight from dinner.</p>
+      <p><span class="k o">Optional</span>The Yau Ma Tei Fruit Market after midnight, five minutes from the cinema, when the wholesale lorries unload, beside the 1930 <b>Yau Ma Tei Theatre</b>, still staging Cantonese opera.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MON 21 ================= -->
+<section class="day">
+  <div class="dhead">
+    <p class="dnum">Mon 21 Dec <span class="tag">Day 6 · together · weekday</span></p>
+    <h3>Big Buddha &amp; movie night<span class="zh">大嶼山</span></h3>
+    <p class="dsum">Lantau on a weekday, when Ngong Ping is at its quietest. You reach Tai O at dawn and climb Lantau Peak after lunch; the group takes the bus up the mountain for a fraction of the cable car and sees Tai O by boat. The last dinner, then the film.</p>
+    <div class="steps"><span class="chip sg">All · ≈ 12,000 steps</span><span class="chip sy">You · ≈ 27,000 with Tai O, the peak and Kowloon Park</span></div>
+  </div>
+
+  <div class="addon">
+    <p class="tlabel">You · at dawn</p>
+    <div class="leg"><div class="t">06:30</div><div class="r"><span class="line" style="--l:var(--mtr-tc)">MTR</span> → Tung Chung, then bus 11 to Tai O</div></div>
+    <div class="stop"><div class="t">08:00</div><div class="s">
+      <h4>Tai O before the tour buses <span class="zh">大澳</span></h4>
+      <p>The stilt-house fishing village while the fishermen are working. Then the <b>10:15 bus 21</b> up to Ngong Ping; the one before leaves at 08:30 and the next at 11:00.</p>
+    </div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Missed the 10:15 bus 21: the 11:00 gets you to Ngong Ping by about 11:20, in time for the Wisdom Path and lunch. Heavy rain: skip Tai O, sleep in and ride up with the group.</p>
+      <p><span class="k o">Optional</span>The restored 1902 police station at the far end of the village, now the Tai O Heritage Hotel, and the stilt-house lanes beyond it.</p>
+    </div>
+  </div>
+
+  <div class="leg"><div class="t">09:00</div><div class="r"><span class="line" style="--l:var(--mtr-tc)">MTR</span> Group: TST → Tung Chung · 40 min</div></div>
+  <div class="leg"><div class="t">09:45</div><div class="r"><span class="line">Bus 23</span> Tung Chung → Ngong Ping · ≈ 45 min over the mountain road · HK$20.40 on weekdays, HK$37 on Sundays and holidays</div></div>
+
+  <div class="note" style="margin:6px 0 10px"><b>The bus instead of the cable car.</b> The Ngong Ping 360 cable car is spectacular but costs roughly HK$250–350 return. The bus climbs the same mountain for HK$20.40 each way on a Monday. Anyone who wants the cable car can ride it down one way; <b>the bus both ways saves around HK$200+ a person.</b></div>
+
+  <div class="meet">
+    <div class="t">10:45</div>
+    <div><p class="who">All six</p><h4>Big Buddha &amp; the Wisdom Path <span class="zh">天壇大佛</span></h4><p>268 steps to the bronze Buddha, and the ten-minute walk to 38 timber columns carved with the Heart Sutra.</p></div>
+  </div>
+
+  <div class="stop"><div class="t">12:15</div><div class="s">
+    <h4>Vegetarian lunch · Po Lin Monastery <span class="zh">寶蓮禪寺</span></h4>
+    <p>The monastery's own vegetarian set meal, properly meat-free.</p>
+  </div></div>
+
+  <div class="seg">
+    <div class="track you">
+      <p class="tlabel">You · peel off</p>
+      <div class="stop"><div class="t">13:15</div><div class="s">
+        <h4>Lantau Peak <span class="zh">鳳凰山</span></h4>
+        <p>Hong Kong's second-highest summit, straight up from Ngong Ping: steep stone steps, roughly three hours up and back, views over the airport and the open sea. Carry water; there's none on the trail.</p>
+        <div class="meta"><span class="chip star">Free</span><span class="chip">Very strenuous</span></div>
+      </div></div>
+      <div class="leg"><div class="t">16:45</div><div class="r"><span class="line">Bus 23</span> + <span class="line" style="--l:var(--mtr-tc)">MTR</span> → TST by ≈ 18:15</div></div>
+      <div class="alt">
+        <p><span class="k b">Backup</span>Cloud on the summit or wet steps: don't go up; take the boat at Tai O with the group instead. Not at the summit by 15:00? Turn back, so you're down well before the 17:45 sunset.</p>
+        <p><span class="k o">Optional</span>Go over the top instead of back: down the far side to Pak Kung Au, about 4.5 km in all on stage 3 of the Lantau Trail, where buses 3M, 11 and 23 to Tung Chung stop. The same effort, no repeated steps, and Sunset Peak across the valley.</p>
+      </div>
+    </div>
+    <div class="track grp">
+      <p class="tlabel">The group · chill</p>
+      <div class="leg"><div class="t">13:20</div><div class="r"><span class="line">Bus 21</span> Ngong Ping → Tai O · 20 min · HK$7.90 · the next is at 14:20</div></div>
+      <div class="stop"><div class="t">14:00</div><div class="s">
+        <h4>Tai O by boat</h4>
+        <p>Snack stalls, and the twenty-minute boat into the estuary, where pink dolphins are a real possibility.</p>
+        <div class="meta"><span class="chip cost">≈ HK$30</span></div>
+      </div></div>
+      <div class="stop"><div class="t">15:45</div><div class="s">
+        <h4>Citygate Outlets, Tung Chung</h4>
+        <p>Bus 11 back; the outlet mall sits on top of the MTR station.</p>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="addon">
+    <p class="tlabel">You · before dinner</p>
+    <div class="stop"><div class="t">18:15</div><div class="s">
+      <h4>Kowloon Park at dusk, the mosque &amp; two old churches</h4>
+      <p>Straight from the MTR: <b>Kowloon Mosque</b>'s white domes as the lights come on, the flamingo pond and Chinese garden in <b>Kowloon Park</b>, open until midnight, then <b>St Andrew's Church</b>, red-brick Gothic of 1906, and <b>Rosary Church</b>, pale-yellow Gothic of 1905, before the walk back to Mirador for about 19:00.</p>
+      <div class="meta"><span class="chip star">Free</span><span class="chip">+ ≈ 3,000 steps</span></div>
+    </div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Late off the mountain: just the mosque and the park, five minutes from Mirador.</p>
+      <p><span class="k o">Optional</span>Back before 17:30? The free <b>Heritage Discovery Centre</b> inside the park is still open.</p>
+    </div>
+  </div>
+
+  <div class="meet">
+    <div class="t">19:00</div>
+    <div><p class="who">All six</p><h4>Last dinner · then the film</h4><p>A final cheap thali in the Mirador or Chungking canteens, then the film at about 20:45 at Emperor Cinemas in iSQUARE, straight across Nathan Road; see the box at the top. Egg waffles on the walk home.</p></div>
+  </div>
+</section>
+
+<!-- ================= TUE 22 ================= -->
+<section class="day">
+  <div class="dhead">
+    <p class="dnum">Tue 22 Dec <span class="tag">Day 7 · departure · flight 14:00</span></p>
+    <h3>Out by bus<span class="zh">再見</span></h3>
+    <p class="dsum">A 14:00 flight means leaving Tsim Sha Tsui by about 10:15. Easy morning, cheap breakfast, and the A21 to the airport.</p>
+    <div class="steps"><span class="chip sg">All · ≈ 5,000 steps</span><span class="chip sy">You · ≈ 11,000 with Kennedy Town</span></div>
+  </div>
+
+  <div class="addon">
+    <p class="tlabel">You · at sunrise</p>
+    <div class="stop"><div class="t">06:15</div><div class="s">
+      <h4>Kennedy Town at first light, then trolley dim sum</h4>
+      <p>MTR to Kennedy Town (≈ 25 min, HK$13.20) for <b>Sai Wan Swimming Shed</b>'s wooden pier and the <b>Belcher Bay Promenade</b> as the light comes up around 07:00. Then the HK$3.30 tram east to Sheung Wan for <b>Lin Heung Kui</b>'s trolley dim sum: most of it is meat or shrimp, so go for the room and the tea, and check its opening time the day before. MTR back from Sheung Wan by 09:00; you'll miss the group breakfast and meet them at checkout.</p>
+    </div></div>
+    <div class="alt">
+      <p><span class="k b">Backup</span>Raining, or a late night after the film: sleep, or keep it close with the promenade east to Hung Hom and the first Star Ferry across and back. The A21 at 10:15 is the only fixed point today.</p>
+      <p><span class="k o">Optional</span>Kowloon Park's morning tai chi, a few minutes from Mirador, and a last pineapple bun from a bakery on the way back.</p>
+    </div>
+  </div>
+
+  <div class="stop"><div class="t">08:00</div><div class="s">
+    <h4>Cha chaan teng breakfast</h4>
+    <p>Australia Dairy Company in Jordan, or Mido Café in Yau Ma Tei for the 1950s tiled room. Milk tea and toast for about HK$40.</p>
+  </div></div>
+
+  <div class="stop"><div class="t">09:15</div><div class="s">
+    <h4>Check out of Hop Inn · egg tarts for the road</h4>
+    <p>Checkout is by 11:00, so there's no rush. Spend your last coins; refund Octopus deposits at an MTR customer service desk or the airport if nobody's coming back.</p>
+  </div></div>
+
+  <div class="leg"><div class="t">10:15</div><div class="r"><span class="line">Airport bus A21</span> Nathan Road, TST → HKG · ≈ 70 min · HK$34.60 · luggage racks on board</div></div>
+
+  <div class="stop"><div class="t">11:30</div><div class="s">
+    <h4>HKG · two and a half hours to spare</h4>
+  </div></div>
+</section>
+
+
+<!-- ================= GATEKEPT · YOURS ONLY ================= -->
+<section class="prac" id="mine">
+  <p class="lbl">Gatekept · just yours · not on the group page</p>
+  <h3 class="sub">Little beautiful things near your beds</h3>
+  <p class="mcap" style="margin:0 0 6px">Small, mostly free, best alone. Almost all of them now have a slot in your days, shown in the second column; the two marked spare are for any free moment.</p>
+
+  <p class="tlabel" style="--tk:var(--azul);margin:22px 0 10px">Near Hong Thai Hotel, Macau</p>
+  <div class="tscroll">
+    <table class="mtab">
+      <thead><tr><th>Little thing</th><th>In your plan</th><th>Walk</th><th>Best at</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr class="mac"><td><b>Hong Kung Temple</b> 康公廟</td><td class="d">Fri 08:40</td><td class="tm">3 min</td><td class="d">Morning</td><td>The bazaar quarter's own temple, a few steps from your street, where locals rather than tour groups light the incense.</td></tr>
+        <tr class="mac"><td><b>Your street's tile sign</b></td><td class="d">Every day</td><td class="tm">Outside</td><td class="d">Any time</td><td>Macau's street names are painted on blue-and-white Portuguese tiles in two languages. Yours, Rua de Cinco de Outubro, marks 5 October 1910, the day Portugal became a republic.</td></tr>
+        <tr class="mac"><td><b>Sunset over the Inner Harbour</b> 內港</td><td class="d">Spare time</td><td class="tm">5 min</td><td class="d">≈ 17:45</td><td>The old wharves face west, so the sun goes down behind mainland China across the water, with fishing boats moored below. Swap it in for Wednesday's Monte Fort sunset if you like.</td></tr>
+        <tr class="mac"><td><b>The Old Protestant Cemetery</b> 基督教墳場</td><td class="d">Fri 08:30</td><td class="tm">6 min</td><td class="d">Morning</td><td>A walled garden of 19th-century graves beside Camões Garden. The painter George Chinnery lies here, and Robert Morrison, who translated the Bible into Chinese. Opens around 08:30.</td></tr>
+        <tr class="mac"><td><b>Travessa da Paixão</b> 戀愛巷</td><td class="d">Thu 07:30</td><td class="tm">10 min</td><td class="d">Before 08:00</td><td>Love Lane: a short pink-and-yellow lane beside the Ruins of St Paul's, empty only early in the morning.</td></tr>
+        <tr class="mac"><td><b>The old Senate's garden and library</b></td><td class="d">Thu 10:00</td><td class="tm">10 min</td><td class="d">Daytime</td><td>Through the tiled hall of the Senate building on Senado Square to a hidden Portuguese garden. Upstairs is a wood-panelled library modelled on the one at Mafra in Portugal. Free.</td></tr>
+        <tr class="mac"><td><b>St Dominic's bell tower</b></td><td class="d">Thu 10:00</td><td class="tm">9 min</td><td class="d">Daytime</td><td>A small free museum of sacred art inside the yellow church's tower, cool and silent.</td></tr>
+        <tr class="mac"><td><b>Sam Kai Vui Kun</b> 三街會館</td><td class="d">Thu 10:00</td><td class="tm">10 min</td><td class="d">Daytime</td><td>The old merchants' guild temple to Kuan Tai, tucked behind Senado Square and thick with incense.</td></tr>
+        <tr class="mac"><td><b>Lou Kau Mansion</b> 盧家大屋</td><td class="d">Thu 10:00</td><td class="tm">10 min</td><td class="d">Daytime · not Mon</td><td>An 1889 merchant's house of grey brick, carved screens and light wells, behind the cathedral. Free.</td></tr>
+        <tr class="mac"><td><b>The pawnshop museum</b> 德成按</td><td class="d">Wed 15:30</td><td class="tm">8 min</td><td class="d">Daytime</td><td>A 1917 pawnshop on Avenida de Almeida Ribeiro, with its fortified storage tower still standing.</td></tr>
+        <tr class="mac"><td><b>Yee Shun</b> 義順鮮奶</td><td class="d">Wed 22:00</td><td class="tm">10 min</td><td class="d">Any time</td><td>Steamed double-skin milk pudding or ginger milk curd on Senado Square: the old town's best vegetarian dessert.</td></tr>
+        <tr class="mac"><td><b>Almond cookies off the charcoal</b> 杏仁餅</td><td class="d">Wed 15:30</td><td class="tm">8 min</td><td class="d">Afternoon</td><td>In the lanes below the Ruins, watch them pressed into wooden moulds and baked over charcoal. The samples are free.</td></tr>
+        <tr class="mac"><td><b>Serradura</b> 木糠布甸</td><td class="d">Fri 09:00</td><td class="tm">Any café</td><td class="d">Afternoon</td><td>Macau's "sawdust pudding" of cream and crushed biscuit: Portuguese, and vegetarian.</td></tr>
+        <tr class="mac"><td><b>Penha Hill</b> 西望洋山</td><td class="d">Thu, optional</td><td class="tm">25 min</td><td class="d">Late afternoon</td><td>A quiet hilltop chapel above the old town, with the Inner Harbour on one side and Nam Van Lake and its bridges on the other.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="tlabel" style="--tk:var(--you);margin:26px 0 10px">Near Mirador, Tsim Sha Tsui</p>
+  <div class="tscroll">
+    <table class="mtab">
+      <thead><tr><th>Little thing</th><th>In your plan</th><th>Walk</th><th>Best at</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><b>Kowloon Park</b> 九龍公園</td><td class="d">Mon 18:15</td><td class="tm">3 min</td><td class="d">Dawn or dusk</td><td>Tai chi on the lawns at dawn, the flamingo pond and the Chinese garden at any hour. Open 05:00 to midnight.</td></tr>
+        <tr><td><b>Kowloon Mosque</b> 九龍清真寺</td><td class="d">Mon 18:15</td><td class="tm">4 min</td><td class="d">Dusk</td><td>White marble domes and minarets at the park's Nathan Road corner, best as the lights come on.</td></tr>
+        <tr><td><b>The Sculpture Walk</b></td><td class="d">Mon 18:15</td><td class="tm">5 min</td><td class="d">Daytime</td><td>A free open-air trail of sculptures through Kowloon Park.</td></tr>
+        <tr><td><b>Heritage Discovery Centre</b> 香港文物探知館</td><td class="d">Mon, if early</td><td class="tm">8 min</td><td class="d">Daytime · not Thu</td><td>Free, in the colonnaded old Whitfield Barracks inside Kowloon Park.</td></tr>
+        <tr><td><b>St Andrew's Church</b> 聖安德烈堂</td><td class="d">Mon 18:15</td><td class="tm">10 min</td><td class="d">Daytime</td><td>Kowloon's oldest Anglican church, red-brick Gothic of 1906 on a green rise above Nathan Road, with the 1902 Kowloon British School next door.</td></tr>
+        <tr><td><b>Rosary Church</b> 玫瑰堂</td><td class="d">Mon 18:15</td><td class="tm">12 min</td><td class="d">Daytime</td><td>Kowloon's oldest Catholic church, pale-yellow Gothic of 1905 on Chatham Road South.</td></tr>
+        <tr><td><b>Signal Hill Garden</b> 訊號山花園</td><td class="d">Fri 15:05</td><td class="tm">8 min</td><td class="d">Daytime</td><td>A hidden hilltop garden whose 1907 tower once dropped a time ball so ships could set their clocks.</td></tr>
+        <tr><td><b>The Peninsula at Christmas</b> 半島酒店</td><td class="d">Fri 21:45</td><td class="tm">5 min</td><td class="d">After dark</td><td>The 1928 hotel's facade in Christmas lights and its fleet of green Rolls-Royces out front. Walking through the lobby is free.</td></tr>
+        <tr><td><b>The Star Ferry pier at first light</b></td><td class="d">Tue backup</td><td class="tm">8 min</td><td class="d">Dawn</td><td>Sailors catch the mooring ropes with boat hooks as the first ferries come in, under the 1915 clock tower.</td></tr>
+        <tr><td><b>Hong Kong Museum of Art</b> 香港藝術館</td><td class="d">Fri 15:05</td><td class="tm">10 min</td><td class="d">Daytime · not Thu</td><td>Free permanent galleries of Chinese painting and calligraphy, with tall windows onto the harbour.</td></tr>
+        <tr><td><b>Ocean Terminal Deck</b> 海運觀點</td><td class="d">Fri 15:05</td><td class="tm">12 min</td><td class="d">Sunset</td><td>A free rooftop deck at the far tip of Harbour City, with the harbour on three sides.</td></tr>
+        <tr><td><b>Harbour City and K11 Musea</b></td><td class="d">Spare time</td><td class="tm">10 min</td><td class="d">Evening</td><td>Christmas displays in both malls; most shops close around 22:00.</td></tr>
+        <tr><td><b>Mammy Pancake</b> 媽咪雞蛋仔</td><td class="d">Fri 16:25</td><td class="tm">8 min</td><td class="d">Before 22:30</td><td>Michelin-listed egg waffles, crisp outside and soft inside, at the Star Ferry pier; there's a second shop in Tsim Sha Tsui East.</td></tr>
+        <tr><td><b>Knutsford Terrace</b> 諾士佛臺</td><td class="d">Fri, late</td><td class="tm">5 min</td><td class="d">Late</td><td>A tucked-away terrace of bars above Kimberley Road, for one drink alone.</td></tr>
+        <tr><td><b>Shanghai Street</b> 上海街</td><td class="d">Sun 20:15</td><td class="tm">Two MTR stops</td><td class="d">Daytime</td><td>Woks, cleavers, bamboo steamers and wooden mooncake moulds in shops that have sold them for generations.</td></tr>
+        <tr><td><b>Yau Ma Tei Theatre</b> 油麻地戲院</td><td class="d">Sun, late</td><td class="tm">Two MTR stops</td><td class="d">Evening</td><td>A 1930 theatre beside the fruit market, still staging Cantonese opera, next to an old red-brick pumping station.</td></tr>
+        <tr><td><b>Kubrick</b></td><td class="d">Sun 21:00</td><td class="tm">Two MTR stops</td><td class="d">Evening</td><td>The bookshop-café beside Broadway Cinematheque, for a coffee before or after your film.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="mcap"><b>Already in your plan, so not repeated here:</b> the promenade and Avenue of Stars, Temple Street, Mong Kok and the fruit market at night; Camões Garden, the Three Lamps and the Red Market at dawn; the Ruins of St Paul's after dark.</p>
+  <p class="mcap"><b>Tiny rituals for anywhere:</b> the front seat on the top deck of any double-decker bus; a yuenyeung, coffee and milk tea mixed, at a cha chaan teng; an egg tart eaten warm, standing up.</p>
+  <p class="mcap">Opening hours are approximate. Check on the day.</p>
+</section>
+
+
+<!-- ================= YOUR MAP, PLACED ================= -->
+<section class="prac" id="mymap">
+  <p class="lbl">Your Google Maps list, placed · Hong Kong only</p>
+  <h3 class="sub">Every Hong Kong place on your map, and where it went</h3>
+  <p class="mcap" style="margin:0 0 14px">All 125 Hong Kong places on your "Hong Kong Places" list. Bold ones were added to your days in this pass; the rest were already there.</p>
+  <div class="tscroll">
+    <table class="mtab">
+      <thead><tr><th>Day</th><th>From your map</th></tr></thead>
+      <tbody>
+        <tr><td class="d">Fri 18</td><td>The bridge's Hong Kong Port · Hop Inn · Chungking Mansions · <b>Signal Hill Garden · the Museum of Art · Ocean Terminal Deck · Mammy Pancake</b> · Tsim Sha Tsui Star Ferry Pier · Golden Bauhinia Square · Kam's Roast Goose (the others) · Lee Tung Street · <b>the Peninsula</b> · Avenue of Stars · the Clock Tower · the Cultural Centre · 1881 Heritage · Temple Street · Kai Kai Dessert · Ladies' Market · Sai Yeung Choi Street · Fa Yuen Street · Yau Ma Tei Fruit Market · <b>West Kowloon Art Park</b> and <b>Knutsford Terrace</b> (optional)</td></tr>
+        <tr><td class="d">Sat 19</td><td>Monster Building · <b>North Point Government Offices</b> (optional) · Shek O Road and To Tei Wan · Big Wave Bay · Shek O Village · <b>villain hitting</b> · Blue House · Pak Tai Temple · Lock Cha · Hong Kong Park · Edward Youde Aviary (the others) · <b>the Zoological and Botanical Gardens · Tai Kwun · PMQ · Graham Street · Tai Cheong Bakery · Luk Yu Tea House · Man Mo Temple · Upper Lascar Row · Man Wa Lane · Ko Shing Street · Guangdong Investment Tower</b> · Lugard Road · <b>the Peak Galleria</b> (optional) · Statue Square · <b>Two IFC</b> · Lan Kwai Fong · the Mid-Levels Escalator (optional). Swap: <b>Stanley Market, Murray House, Repulse Bay's statues and beach, the Aberdeen sampans</b>. Rain: M+ and the Palace Museum</td></tr>
+        <tr><td class="d">Sun 20</td><td>Lion Rock · Wong Tai Sin Temple · Chi Lin Nunnery · Nan Lian Garden · <b>Chi Lin Vegetarian</b> (optional) · <b>Choi Hung Estate</b> · Ten Thousand Buddhas · <b>Tsz Shan Monastery</b> (swap) · <b>Hong Kong Heritage Museum</b> (rain) · Sha Tin Racecourse · One Dim Sum, Harbour City and K11 Musea (the others) · Kowloon Walled City Park · Goldfish Street · Bird Garden · Flower Market Road · <b>Kam Wah Café</b> · Apliu Street · Golden Computer Arcade · Kung Wo · Hop Yik Tai · Dragon Centre · <b>Shanghai Street</b> · Broadway Cinematheque · <b>Yau Ma Tei Theatre</b></td></tr>
+        <tr><td class="d">Mon 21</td><td>Tai O · the Big Buddha · Wisdom Path · Po Lin Monastery · Lantau Peak · Citygate (the others) · <b>Kowloon Mosque · Kowloon Park · St Andrew's Church · Rosary Church</b> · <b>the Heritage Discovery Centre</b> (if you're back early) · Emperor Cinemas iSQUARE</td></tr>
+        <tr><td class="d">Tue 22</td><td><b>Sai Wan Swimming Shed · Belcher Bay Promenade · Lin Heung Kui</b> · Australia Dairy Company and Mido Café (the others' breakfast)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 class="sub" style="margin-top:26px;font-size:1.1rem">Not on the timeline, and why</h3>
+  <div class="tscroll">
+    <table class="mtab">
+      <thead><tr><th>Places</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><b>Lamma (Yung Shue Wan) · Cheung Chau</b></td><td>Each needs half a day. The only swap is Sunday after the races, instead of the Walled City and the markets.</td></tr>
+        <tr><td><b>Sai Kung waterfront · Ping Shan Heritage Trail</b></td><td>An hour or more each way into the New Territories: next trip.</td></tr>
+        <tr><td><b>Happy Valley Racecourse</b></td><td>Its race night is Wednesday 16, when you're in Macau.</td></tr>
+        <tr><td><b>Ozone</b></td><td>The bar at the top of the ICC, the highest in the world: a pricey, smart-dress splurge for any night.</td></tr>
+        <tr><td><b>Tamar Park</b></td><td>An alternative sunset spot on Friday, 15 minutes west of Golden Bauhinia Square.</td></tr>
+        <tr><td><b>Spring Deer · Maxim's Palace · Yat Lok · Tsim Chai Kee · Tim Ho Wan · Cheung Hing Kee</b></td><td>Meat first: for the others' meals. Yat Lok and Tsim Chai Kee are on Saturday's lanes if anyone wants them.</td></tr>
+        <tr><td><b>Peak Tram · Sky Terrace 428 · Ngong Ping 360 · Airport Express</b></td><td>The paid versions you skip on purpose: minibus 1, Lugard Road, bus 23 and the A21.</td></tr>
+        <tr><td><b>Kung Tak Lam · Sangeetha · Woodlands · Three Virtues</b></td><td>Vegetarian restaurants for any meal: Kung Tak Lam is in Tsim Sha Tsui, Sangeetha and Woodlands in Tsim Sha Tsui East.</td></tr>
+        <tr><td><b>Shop Easy</b></td><td>Indian groceries, a few doors from Mirador.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="mcap">The 48 Macau places on the same list are in the Macau days and the gatekept list above.</p>
+</section>
+
+
+<!-- ================= EAT, SHOP & TRAVEL CHEAP ================= -->
+<section class="prac" id="cheap">
+  <p class="lbl">Eat cheap, shop cheap, travel cheap</p>
+
+  <h3 class="sub">Cheap eats, near where you sleep</h3>
+  <div class="tscroll">
+    <table class="mtab">
+      <thead><tr><th>Place</th><th>Where</th><th>What to get</th><th>Roughly</th><th>Veg</th></tr></thead>
+      <tbody>
+        <tr><td><b>Mirador &amp; Chungking canteens</b></td><td>Your building, and 36–44 Nathan Rd two minutes south</td><td>Indian veg thali, dosa, chai</td><td class="tm">HK$50–80</td><td class="vy">Yes</td></tr>
+        <tr><td><b>Woodlands</b></td><td>Wing On Plaza, Mody Rd, TST East</td><td>South or North Indian thali, the splurge meal</td><td class="tm">HK$140–185</td><td class="vy">Pure veg</td></tr>
+        <tr><td><b>Sangeetha</b></td><td>Wing On Plaza, TST East</td><td>Thali, dosa</td><td class="tm">from ≈ HK$110</td><td class="vy">Pure veg · ghee</td></tr>
+        <tr><td><b>Two-dish rice</b> 兩餸飯</td><td>Takeaway counters, Mong Kok &amp; Sham Shui Po</td><td>Rice plus any two dishes from the counter</td><td class="tm">HK$30–40</td><td class="va">Pick veg dishes, ask</td></tr>
+        <tr><td><b>Kai Kai Dessert</b></td><td>29 Ning Po St, Jordan</td><td>Sweet soups, sesame paste, tofu pudding · Michelin Bib Gourmand</td><td class="tm">≈ HK$25–45</td><td class="va">Most</td></tr>
+        <tr><td><b>Australia Dairy Company</b></td><td>47 Parkes St, Jordan</td><td>Scrambled egg toast, steamed milk pudding</td><td class="tm">≈ HK$40–60</td><td class="va">Eggs, no meat if you ask</td></tr>
+        <tr><td><b>Kung Wo Beancurd Factory</b></td><td>118 Pei Ho St, Sham Shui Po</td><td>Tofu pudding, soy milk, fried tofu · can sell out late in the day</td><td class="tm">HK$5–15</td><td class="vy">Yes</td></tr>
+        <tr><td><b>Hop Yik Tai</b></td><td>121 Kweilin St, Sham Shui Po</td><td>Rice rolls in sesame, sweet and soy sauce</td><td class="tm">≈ HK$16–22</td><td class="va">Plain rolls, ask</td></tr>
+        <tr><td><b>Cheung Hing Kee</b></td><td>Lock Rd, TST</td><td>Pan-fried pork buns · Bib Gourmand 2026</td><td class="tm">≈ HK$30</td><td class="vn">No</td></tr>
+        <tr class="mac"><td><b>Woodlands Macau</b></td><td>107–117 Rua de Paris, near Wynn Macau</td><td>Dosa, daily thali</td><td class="tm">≈ MOP 80–120</td><td class="vy">Pure veg</td></tr>
+        <tr class="mac"><td><b>Ngao Kei Ka Lei Chon</b></td><td>1 Rua de Cinco de Outubro, your hotel's street</td><td>Curry noodles · Michelin-listed</td><td class="tm">≈ MOP 50–80</td><td class="vn">No</td></tr>
+        <tr class="mac"><td><b>Cheong Kei</b></td><td>68 Rua da Felicidade, near the hotel</td><td>Bamboo-pressed noodles · Bib Gourmand 2026</td><td class="tm">≈ MOP 50–70</td><td class="vn">No</td></tr>
+        <tr class="mac"><td><b>Nam Ping</b></td><td>Rua de Cinco de Outubro</td><td>Old bakery-café: milk tea, sandwiches, egg sandwich</td><td class="tm">MOP 35–65</td><td class="va">Egg or cheese only</td></tr>
+        <tr class="mac"><td><b>Sun Yuen Teahouse</b></td><td>Old town</td><td>Old-style dim sum; tea MOP 4 a head</td><td class="tm">MOP 16–34 a plate</td><td class="vn">Mostly no</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="mcap">Prices come from 2024–2026 menus and listings and will have crept up. "Ask" means show 我食齋 (I eat Buddhist vegetarian) and 唔要蠔油 (no oyster sauce).</p>
+
+  <div class="pgrid" style="margin-top:22px">
+
+    <div class="card">
+      <h4>Food hacks</h4>
+      <ul>
+        <li><b>Tea sets, mid-afternoon.</b> Cha chaan teng usually run cheaper afternoon sets from about 14:30 to 18:00, with a drink included. Eat your big meal then.</li>
+        <li><b>Two-dish rice</b> is Hong Kong's cheapest hot meal. Point at two trays, take it away, eat it in a park.</li>
+        <li><b>Bakery breakfast:</b> a pineapple bun, egg tart or cocktail bun costs under HK$15. Ask about lard in the crust.</li>
+        <li><b>Cooked food centres</b>, on the upper floors of municipal market buildings, are cheaper than street restaurants and seat six easily.</li>
+        <li><b>Supermarket breakfasts:</b> yoghurt, fruit, bread and juice from Wellcome cost a third of a café breakfast.</li>
+        <li><b>Know the extra charges.</b> Dim sum places charge tea per head, and sit-down restaurants add a 10% service charge. Cha chaan teng, noodle shops and stalls don't.</li>
+        <li><b>Use the Michelin Bib Gourmand list.</b> It's the official cheap-but-good list for both cities, and many entries cost under HK$60.</li>
+        <li><b>Free tasting:</b> almond cookies down Rua do Cunha in Taipa and jerky samples on the streets below the Ruins of St Paul's.</li>
+        <li><b>Water is free.</b> Tap water is safe, and parks and trailheads have public water dispensers. Carry a bottle.</li>
+        <li><b>Order as six.</b> Share dishes family-style; it's cheaper per head than six separate meals.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Travel hacks</h4>
+      <ul>
+        <li><b>The tram is a flat HK$3–3.30</b> however far you go. Ride the upper deck end to end as cheap sightseeing.</li>
+        <li><b>The Star Ferry</b> costs about HK$5 on the upper deck on weekdays and HK$6.50 at weekends.</li>
+        <li><b>Taxis across the harbour</b> add tunnel tolls. Take the MTR or the ferry between Kowloon and the Island.</li>
+        <li><b>Octopus deposit:</b> you get the HK$50 back at any MTR service desk, minus a handling fee of about HK$11 if you return it within 90 days. Or keep it as a souvenir and spend the balance at 7-Eleven.</li>
+        <li><b>Day passes rarely pay off.</b> This plan walks a lot; pay as you go.</li>
+        <li><b>Macau's casino shuttles are free</b> and anyone can ride them. They cover the ferry terminals, the bridge port, Cotai and the peninsula.</li>
+        <li><b>Macau buses are a flat MOP 6</b>, exact change. The light rail takes tokens from MOP 6.</li>
+        <li><b>Free Wi-Fi:</b> look for <b>Wi-Fi.HK</b> in parks, MTR stations and libraries.</li>
+        <li><b>Offline first:</b> download Citymapper's Hong Kong map and Google Maps offline areas for both cities.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Cheapest shopping · Hong Kong's DMart</h4>
+      <ul>
+        <li><b>Wellcome</b> 惠康 is the cheapest big supermarket chain: a basket that costs HK$200 here runs about HK$230 at AEON.</li>
+        <li><b>PARKnSHOP</b> 百佳 is the same price tier. <b>AEON</b> is the nearest thing to a hypermarket.</li>
+        <li><b>759 Store</b> sells imported Japanese and Korean snacks cheaper than the supermarkets. <b>Don Don Donki</b> is open late.</li>
+        <li><b>Daiso</b> and <b>Living PLAZA</b> are fixed-price shops for adaptors and travel bits.</li>
+        <li><b>Sasa</b> and <b>Bonjour</b> for discount cosmetics; <b>Mannings</b> and <b>Watsons</b> for medicine; <b>GU</b>, Uniqlo's cheaper sister, if you need a warm layer.</li>
+        <li><b>Indian groceries:</b> <b>Shop Easy Superstore</b>, basement of 66–70 Nathan Road, is a few doors from Mirador. Chungking Mansions has <b>New Delhi Store</b> and <b>Indian Provision Store</b> (Shop 55–56, 1/F). <b>Maharaja Indian Emporium</b> is at 6 Carnarvon Road.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Cheapest shopping · markets</h4>
+      <ul>
+        <li><b>Ladies' Market</b>, Mong Kok: clothes, bags and souvenirs. Offer 20–30% below the asking price on one item, and up to half on four or more.</li>
+        <li><b>Temple Street</b>: souvenirs and trinkets at night. Haggle the same way.</li>
+        <li><b>Apliu Street</b>, Sham Shui Po: phone cables and accessories from HK$5–20, second-hand phones, repairs.</li>
+        <li><b>Golden Computer Arcade</b>, Sham Shui Po: electronics 10–25% below the chains. Many are parallel imports with no Hong Kong warranty. No bargaining inside.</li>
+        <li><b>Fa Yuen Street</b> for trainers, <b>Sai Yeung Choi Street South</b> for phones and gadgets.</li>
+        <li><b>Haggle at street stalls only</b>, never in malls, chains, pharmacies or supermarkets. Watch for fakes.</li>
+        <li><b>No sales tax:</b> the tag price is the final price. Bring a bag; shops charge for plastic ones.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Cheapest shopping · Macau</h4>
+      <ul>
+        <li><b>San Miu</b> supermarkets sell almond cookies and biscuits without the tourist markup.</li>
+        <li><b>Choi Heong Yuen</b> is the local alternative to Koi Kei for almond cookies and egg rolls. Sample before you buy.</li>
+        <li><b>Supermarkets</b> sell Portuguese tinned fish, olive oil, chocolate and wine for much less than Hong Kong. They make good cheap gifts.</li>
+        <li><b>Pay in patacas</b> where you can, and spend them before Friday's bus.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Free, and beautiful</h4>
+      <ul>
+        <li><b>Kowloon Park's flamingos</b>, five minutes from Mirador.</li>
+        <li><b>The Zoological and Botanical Gardens</b> above Central: orangutans and flamingos, free.</li>
+        <li><b>Tamar Park</b>, Admiralty, for sunset on the Island side.</li>
+        <li><b>The Peak Galleria's rooftop deck</b>, free, beside the paid Sky Terrace.</li>
+        <li><b>Sai Wan Swimming Shed</b>, Kennedy Town: a wooden pier at sunset, at the end of the tram line.</li>
+        <li><b>Yau Ma Tei Fruit Market</b>, a 1913 wholesale market, busiest late at night.</li>
+        <li><b>Choi Hung Estate's rainbow blocks</b>, near Diamond Hill. People live there, so keep it quiet.</li>
+        <li><b>Villain hitting</b> under the Canal Road flyover, Causeway Bay: a folk ritual. Watching is free; a session costs roughly HK$50–100.</li>
+        <li><b>A name chop</b> carved on Man Wa Lane, Sheung Wan: the most personal souvenir in the city.</li>
+        <li><b>Roasted chestnuts</b> from winter street carts.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Small things that save hassle</h4>
+      <ul>
+        <li><b>Plugs:</b> both cities use the British three-pin socket. Bring two adaptors and a multi-plug strip for six phones.</li>
+        <li><b>No tipping:</b> restaurants that want it add 10% to the bill.</li>
+        <li><b>Stand on the right</b> on MTR escalators; people walk up the left.</li>
+        <li><b>Carry tissues.</b> Small eateries often don't give napkins, and some toilets lack paper.</li>
+        <li><b>Toilets:</b> malls and larger MTR stations have the cleanest free ones.</li>
+        <li><b>Queue for minibuses and taxis</b> at the marked stands; drivers won't stop just anywhere.</li>
+        <li><b>Shared tables:</b> in cha chaan teng, strangers join your table. That's normal.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>More ways to save</h4>
+      <ul>
+        <li><b>Cross the harbour by Star Ferry, not the MTR:</b> HK$5, or HK$6.50 at weekends, against HK$10.60, with the better view. Saturday's trips to Central and back both work; the last ferry from Central leaves around 23:30.</li>
+        <li><b>Never buy MTR single tickets.</b> They cost about 15% more than Octopus: HK$12.50 against HK$10.60 from Tsim Sha Tsui to Central.</li>
+        <li><b>Tap your zero-markup card at the MTR gates.</b> Contactless Visa and Mastercard pay the same fare as Octopus, so you top up less and strand less cash on the card. Keep the Octopus for minibuses, trams, ferries and the Lantau buses.</li>
+        <li><b>Get the Octopus deposit back:</b> run the card down and return it at Tsim Sha Tsui station on Tuesday morning for HK$39 plus any balance. Keeping it as a souvenir? Let it pay the A21 instead: a card can go negative once, by up to HK$35, and the deposit absorbs it.</li>
+        <li><b>Eat out at lunch, not dinner.</b> Lunch sets (午市套餐), and dim sum before 11:00 or after 14:00, are often 20–30% cheaper than the same food in the evening.</li>
+        <li><b>Pack breakfasts from India:</b> ready-to-eat poha, upma and instant meals in your checked bag, with hot water from the guesthouse, save about HK$30–50 a morning. Packaged vegetarian food for your own use is generally fine in both cities.</li>
+        <li><b>Walk past the touts.</b> At Chungking Mansions' entrance they steer you to pricier places, so walk in and choose a canteen yourself. Skip the camera and phone shops on lower Nathan Road too, where tourist prices are common: buy electronics at fixed-price chains like Fortress and Broadway, or in Sham Shui Po.</li>
+        <li><b>Dune in IMAX for about HK$85:</b> CineArt MegaBox in Kowloon Bay charged HK$85 for IMAX on Mondays when it opened in 2025, against HK$160 or more at iSQUARE. Confirm when Monday's tickets open, around 17–19 December. The MTR there and back is HK$18.40.</li>
+        <li><b>Buy Broadway Cinematheque tickets at the box office:</b> booking online adds HK$10 a ticket.</li>
+        <li><b>Ask for visitor vouchers.</b> In past winters the Tourism Board gave visitors free HK$100 dining vouchers. A 2026 round isn't confirmed, so ask at the visitor centre by the Tsim Sha Tsui Star Ferry pier.</li>
+        <li><b>Withdraw once in each city:</b> each ATM withdrawal can carry an operator fee.</li>
+        <li><b>Macau:</b> skip the Macau Pass, whose MOP 3 fare needs real-name registration; MOP 6 in coins is simpler for two days, and Alipay and WeChat Pay get no discount. Wynn's free shuttle links Wynn Macau's south entrance with the bridge port, changing at the Outer Harbour ferry terminal, 10:20–19:30. It's free, but allow an hour; bus 101X is MOP 6 and quicker.</li>
+        <li><b>Before you fly:</b> pick seats free at online check-in rather than paying early; eat in the Bangalore lounge if any of your cards includes lounge access; and if you buy electronics, India's duty-free allowance is ₹50,000 a person, with about 38.5% duty on anything above it.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PRACTICAL ================= -->
+<section class="prac">
+  <p class="lbl">Making it cheap, and making two speeds work</p>
+  <div class="pgrid">
+
+    <div class="card">
+      <h4>Your two bases</h4>
+      <p><b>Macau · nights of 16 and 17 Dec</b><br>Hong Thai Hotel, 177–179 Rua de Cinco de Outubro. A short walk from the Ruins of St Paul's and Senado Square. Listed phone: +853 2892 3923.</p>
+      <p><b>Hong Kong · nights of 18 to 21 Dec</b><br>Hop Inn on Nathan Road, Mirador Mansion, 58 Nathan Road, Tsim Sha Tsui. Listings put the check-in desk at Flat C2 on the 13th floor, with check-in from 15:00 and checkout by 11:00. Desk hours differ between listings, so email them at least 48 hours ahead with your arrival time.</p>
+      <p>Booking sites disagree on small details for both. Your confirmation emails win.</p>
+    </div>
+
+    <div class="card">
+      <h4>The to-do list, with dates</h4>
+      <ul class="chk">
+        <li class="cw" style="padding:0">Now · by 6 Dec</li>
+        <li>Don't book the coach online: that sells the MOP 280 fare. The free ticket is issued at counters 38–40 after you land. Optionally email cs@macauhkairportbus.com to ask whether free seats can be held for six on the 13:00</li>
+        <li>All six: Hong Kong Pre-arrival Registration, free online. The airline checks it at check-in</li>
+        <li>Passports: six months' validity for Hong Kong; Macau's usual rule is 90 days beyond your stay</li>
+        <li>Cash: skip buying Hong Kong dollars in India; notes there cost 6–8% over the real rate. Carry a zero-markup card (Niyo or similar) for ATMs, plus about US$100 in notes as a backup</li>
+        <li>In the Niyo app: international ATM withdrawals switched on, and a daily limit that covers HK$800 at once</li>
+        <li>Data for every phone. eSIM phones: a Hong Kong + Macau eSIM. Others: an Airtel roaming pack that lists both places, or a Matrix SIM, which takes 2–3 days to arrive</li>
+        <li>Email Hop Inn your arrival time, Friday about 13:00, and ask about leaving bags</li>
+        <li class="cw" style="padding:0">Week of 7 Dec</li>
+        <li>Install the apps (see Money &amp; apps) and download offline maps</li>
+        <li>Save the Coloane, Dragon's Back, Lion Rock and Lantau Peak routes offline</li>
+        <li>Want Disneyland? Its 1-day ticket with a free snack must be bought by 15 Dec (see Deals worth knowing)</li>
+        <li class="cw" style="padding:0">13–15 Dec</li>
+        <li>Activate the roaming pack. If its 10 days run from purchase, buy it on the 13th or later</li>
+        <li>Re-check the free coach timetable</li>
+        <li>Check Wednesday's show times on the Light Up Macao map, lum.macaotourism.gov.mo</li>
+        <li>Check film showtimes at Emperor Cinemas iSQUARE</li>
+        <li>Look at MyObservatory's 9-day forecast</li>
+        <li class="cw" style="padding:0">On the trip</li>
+        <li>Wed 16: boarding passes and baggage receipts in hand for the coach counter; patacas from the Macau Port ATM</li>
+        <li>Wed 16 or Thu 17: phone Lock Cha about Saturday lunch for six</li>
+        <li>Fri 18: Hong Kong dollars from the bridge port's ATM; Octopus cards; book six seats for Monday's film; check the Sha Tin race card for the first race time</li>
+        <li>Sat 19: check Broadway Cinematheque's Sunday programme</li>
+        <li>The night before every hike: check MyObservatory</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>What the week costs · per person</h4>
+      <p>Excluding flights and your two hotels, which are booked. Hong Kong dollars convert at about ₹12, and Macau takes them at par.</p>
+      <dl style="margin-top:10px">
+        <dt>Airport → Macau: free coach, taxi share</dt><dd>≈ HK$30</dd>
+        <dt>Macau buses and light rail, two days</dt><dd>≈ HK$40</dd>
+        <dt>Macau → TST: taxi share, bridge bus, A21</dt><dd>≈ HK$130</dd>
+        <dt>Hong Kong transport, four days</dt><dd>≈ HK$200</dd>
+        <dt>A21 to the airport</dt><dd>HK$34.60</dd>
+        <dt>Food, 7 days, cheap eating</dt><dd>≈ HK$1,400</dd>
+        <dt>Races and movie night</dt><dd>≈ HK$100–150</dd>
+        <dt>Egg tarts, boats, massages, extras</dt><dd>≈ HK$150–400</dd>
+        <dt>Mobile data for the week, bought in India</dt><dd>≈ ₹1,100–1,200</dd>
+        <dt class="tot">Total, before hotels</dt><dd class="tot">≈ ₹26,000–30,000</dd>
+      </dl>
+      <p style="margin-top:12px">That's ≈ HK$2,100–2,400 on the ground, plus the data. The HK$50 Octopus deposit comes back to you. Your solo extras, Broadway Cinematheque and the Lion Rock taxi if you take it, add about HK$80–180.</p>
+    </div>
+
+    <div class="card">
+      <h4>Every saving, in one place</h4>
+      <ul>
+        <li><b>ATMs on a zero-markup card, not notes bought in India</b> — 6–8%, about ₹2,000 on a week's spending money.</li>
+        <li><b>Macau's free coach from the airport</b>, not the public route — ≈ HK$75.</li>
+        <li><b>A21 bus to the airport, not the Airport Express</b> — ≈ HK$70.</li>
+        <li><b>Bridge bus back to Hong Kong, not the ferry</b> — ≈ HK$100, and it drops you on Nathan Road.</li>
+        <li><b>Wynn's free shuttle home from Cotai</b>, not a taxi — ≈ MOP 25 a head.</li>
+        <li><b>Minibus 1 to the Peak, not the tram</b>, and Lugard Road instead of Sky Terrace — ≈ HK$140.</li>
+        <li><b>Bus 23 up Lantau, not the cable car</b> — ≈ HK$200+.</li>
+        <li><b>Free shows:</b> Light Up Macao, the Cotai fountains and the Symphony of Lights cost nothing; the races cost HK$10.</li>
+        <li><b>Mirador and Chungking canteens, cha chaan teng and dai pai dong</b> — full meals under HK$80.</li>
+        <li><b>Tap water is safe</b>; carry a bottle and refill.</li>
+      </ul>
+      <p style="margin-top:10px">Together these save roughly <b>₹9,000 a person — HK$600 on the ground plus ≈ ₹2,000 on cash — over ₹50,000 across the six of you.</b></p>
+    </div>
+
+    <div class="card">
+      <h4>Deals worth knowing</h4>
+      <ul>
+        <li><b>Disneyland's Midweek Getaway</b> is HK$535, 20% off, but only on Wednesdays. Your one Wednesday is the Macau crossing, so it would cost you the free coach and the first Macau evening. On another day, the 1-day ticket with a free snack starts at HK$669 if bought by 15 Dec, and two days cost HK$769.</li>
+        <li><b>Book online, not at the counter:</b> Sky100 is HK$149 instead of HK$198, and Macau Tower's observation deck about MOP 140 instead of MOP 208. First-time Klook users get an extra new-user discount.</li>
+        <li><b>Museum free days miss you:</b> Hong Kong's Space Museum and the Science Museum's permanent exhibitions are free on Wednesdays, when you're in Macau, and the Macau Museum on Tuesdays and the 15th, so it's MOP 15 on Thursday. The Hong Kong Museum of Art's permanent galleries are free any day.</li>
+        <li><b>Happy hour</b> runs roughly 17:00–20:00: beer around HK$50 and cocktails around HK$70, about half the later prices. Some Lan Kwai Fong venues charge ≈ HK$200 entry after 21:00 at weekends.</li>
+        <li><b>No cinema deal</b> fits your dates: Hong Kong's HK$30 Cinema Day was in April.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>How the split days work</h4>
+      <p><b>Everyone needs data in both cities, from the moment you land.</b> You reach Macau without passing a Hong Kong shop, so sort it out in India. Phones with eSIM: a Hong Kong + Macau eSIM, since many Hong Kong plans leave Macau out. Phones without, like your M15: an Airtel roaming pack that lists both places (postpaid plans include a free 5 GB for 5 days, so top up for the last two; prepaid is about ₹1,198 for 10 days and 3 GB), or a Matrix Hong Kong + Macau physical SIM for about ₹1,099.</p>
+      <p><b>Making 3 GB last a week:</b> offline Google Maps for both cities, WhatsApp's automatic downloads and phone backups switched off, and hotel Wi-Fi or the free Wi-Fi.HK hotspots for anything big.</p>
+      <p><b>Share a hotspot when you're together.</b> Two phones with data can keep all six on maps and messages. On the split days you're on your own, so you need your own data whatever the others do.</p>
+      <p><b>Meet at places, not on calls.</b> Every convergence here is a place and a time. Signal drops in MTR concourses, market alleys and the lift lobbies of Mirador and Chungking.</p>
+      <p><b>Share live location</b> with each other on split days, and use the Citybus or HK Bus apps for live bus times.</p>
+      <p><b>Anything marked <span style="color:var(--grp)">Group can join</span></b> is the easy way in if anyone gets curious about your route.</p>
+    </div>
+
+    <div class="card">
+      <h4>Eating vegetarian</h4>
+      <p><b>In Hong Kong you're sleeping next to the answer:</b> the canteens of Mirador and Chungking Mansions do full Indian veg thalis for HK$50–80, late.</p>
+      <p><b>Macau is the hard part.</b> Its own cooking is pork, chicken and salt cod. <b>Woodlands</b>, at 107–117 Rua de Paris near Wynn Macau, calls itself the city's only Indian vegetarian restaurant: dosas and thalis, lunch 11:30–15:30 and dinner 18:00–22:30. It's Wednesday's dinner. On Thursday, Taipa Village has a few Indian restaurants for lunch; Cotai is thin at night, so expect plain noodles with greens, or ask at Goa Nights in Broadway.</p>
+      <p><b>The Cantonese trap:</b> "vegetable" dishes routinely use oyster sauce, lard or chicken stock. Ask for <b>齋</b>. Show the characters:</p>
+      <dl class="ph">
+        <dt>我食齋</dt><dd>I eat Buddhist vegetarian</dd>
+        <dt>唔要蠔油</dt><dd>No oyster sauce</dd>
+        <dt>唔要豬油</dt><dd>No lard</dd>
+      </dl>
+      <p style="margin-top:12px"><b>Built into the week:</b> Woodlands (Wed), thalis at Mirador (Fri, Mon), Lock Cha veg dim sum (Sat), Po Lin monastery (Mon).</p>
+    </div>
+
+    <div class="card">
+      <h4>If it rains or the cloud comes down</h4>
+      <p>December is usually the driest month in both cities, so this is a contingency. But a summit in cloud is pointless, and wet stone steps are genuinely dangerous, Lantau Peak above all.</p>
+      <p><b>Thu, instead of the forts and Coloane:</b> the Macau Museum and the Grand Prix Museum, then the Cotai resorts with the group, all indoors.</p>
+      <p><b>Sat, instead of Dragon's Back:</b> sleep in and join the group in Central's lanes, or do M+ and the Hong Kong Palace Museum in West Kowloon.</p>
+      <p><b>Sun, instead of Lion Rock:</b> start at Wong Tai Sin an hour later. The races run in light rain, and the grandstand is covered.</p>
+      <p><b>Mon, instead of Lantau Peak:</b> stay with the group. Tai O's stilt houses are better in mist anyway.</p>
+      <p><b>The group:</b> Harbour City, K11 Musea, Pacific Place and the IFC are all linked indoors, and a longer massage fixes most weather.</p>
+    </div>
+
+    <div class="card">
+      <h4>Money &amp; apps</h4>
+      <p><b>Use ATMs, not exchange counters in India.</b> Hong Kong dollar notes bought in India cost 6–8% over the real rate; a zero-markup card like Niyo at a local ATM costs almost nothing extra. Choose to be charged in the local currency if the ATM offers to convert to rupees, and cancel if it shows an operator fee.</p>
+      <p><b>Wednesday, at Macau Port:</b> withdraw about MOP 400–500 each at the arrivals-hall ATM, before the taxis. Taxis, buses and light rail tickets want cash, many small shops refuse foreign cards, and paying in patacas avoids the ~3% you lose paying in Hong Kong dollars. For more, there are Bank of China, BNU and ICBC machines along Avenida de Almeida Ribeiro, about five minutes from the hotel. Keep MOP 65 back for Friday's bridge bus.</p>
+      <p><b>Friday, at the bridge's Hong Kong Port:</b> withdraw Hong Kong dollars at the Bank of China or Hang Seng ATM in the arrival hall, before the A21. HK$700–800 in cash covers your frugal four days, Octopus card included (HK$150, cash only); the others may want HK$800–1,000. Nathan Road has plenty of HSBC, Hang Seng and Bank of China ATMs if you run low.</p>
+      <p><b>Backup cash:</b> about US$100 in notes in case a card or ATM fails. US dollars cost under 1% over the real rate in India, and the ground-floor booths of Mirador and Chungking Mansions change them at some of the best rates in the city.</p>
+      <p><b>In Macau</b>, change comes back in patacas, and paying in Hong Kong dollars at par quietly costs about 3%. Spend your patacas before Friday's bus.</p>
+      <p><b>Friday's A21</b> takes contactless Visa and Mastercard, but cards are sometimes declined, so keep HK$34.60 in exact change as a backup.</p>
+      <p><b>Apps:</b> Citymapper and MTR Mobile for routes, the Citybus and HK Bus apps for live bus times, Google Maps for Macau's buses, MyObservatory for weather warnings, OpenRice with its vegetarian filter, and Google Translate's camera for menus.</p>
+    </div>
+
+    <div class="card">
+      <h4><span class="dot" style="background:var(--you)"></span>Your kit</h4>
+      <p><b>Trail shoes that also walk city pavement</b>: three of your days go from summit to street. <b>A headlamp</b> for Lion Rock in the dark. <b>1.5 L of water</b> for each hike. <b>A 10,000 mAh power bank.</b></p>
+      <p><b>Mid-December light:</b> sunrise ≈ 07:00, sunset ≈ 17:45 in both cities. Weather is usually dry and 15–20 °C, the best hiking month of the year, and colder on the summits at dawn.</p>
+      <p><b>Going alone, safely:</b> post each route in the group chat before you start, and keep live location on. Hong Kong's long-distance trails, Dragon's Back and Lantau Peak included, have numbered distance posts every 500 m; if you need help, call 999 and read out the nearest one. 999 works in Macau too. Pack a thin windproof layer for the summits at dawn.</p>
+    </div>
+
+    <div class="card">
+      <h4>Entry — Indian passports</h4>
+      <p><b>Hong Kong:</b> complete the free online Pre-arrival Registration before you fly; the airline checks it at check-in. With Wednesday's coach you first use it at the bridge on Friday. It allows repeat visits for six months, so it also covers the fallback of entering Hong Kong on Wednesday.</p>
+      <p><b>Macau:</b> visa-free for Indian passports for up to 30 days. The usual rule is a passport valid for 90 days beyond your stay. Wednesday's free coach also needs your boarding pass to Hong Kong and a signed declaration.</p>
+      <p><b>Passports at every crossing:</b> two border posts each way on the bridge days, and Macau's casino floors are 21 and over with the physical passport.</p>
+      <p><b>If a passport goes missing:</b> report it to the police, then go to the Consulate General of India in Admiralty, which issues a one-way Emergency Certificate to India, usually within a working day, on weekdays. After-hours emergency hotline: 9077 1083.</p>
+      <p>Rules change without much notice. <b>Verify on the official immigration sites close to departure.</b></p>
+    </div>
+
+    <div class="card">
+      <h4>Cross-checked on 30 November</h4>
+      <p><b>Confirmed on official pages.</b> Light Up Macao 2026's sites, installations and 18:00–22:00 hours; the Bank of China and Hang Seng ATMs at the bridge's Hong Kong Port; a ten-race day meeting at Sha Tin on 20 December, on the Jockey Club's fixture list; WinterFest's Christmas Town in Statue Square; Disneyland's Wednesday price. Still standing from 15 November: the free coach and its check-in rules, Monte Fort's 07:00 opening, Mandarin's House closing on Wednesdays, Guia Fortress opening at 09:00, Wynn's shuttle hours, the A21 at the bridge port, TurboJet's sailings and bus 21's weekday times.</p>
+      <p><b>Changed after checking.</b> Light Up Macao has no old-town sites this year, so Wednesday evening now runs from Woodlands to the Science Center, Nam Van Lake and Barra, and Thursday ends at the ZAPE lights or Wynn's Tree. The coach's free ticket comes from the counter: the operator's website only sells the MOP 280 fare. Cash now comes from ATMs at each border, the data advice covers phones without eSIM, and Saturday evening is WinterFest's Christmas Town.</p>
+      <p><b>Still for you to confirm.</b> Six seats on the coach, first come, first served. Hop Inn's desk hours and bag drop. Lock Cha's table. The first race time at Sha Tin. Wednesday's show times on the Light Up Macao map. And whether Ponte 16, a few minutes from your Macau hotel, still runs a free shuttle to the bridge port: older guides list one, and it would replace the taxis.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="foot">
+  <p><b>Assumptions.</b> Landing at HKG at 11:00 on Wednesday 16 December and flying out at 14:00 on Tuesday 22 December. Two nights at Hong Thai Hotel in Macau (16 and 17 Dec) and four at Hop Inn on Nathan Road (18 to 21 Dec), six people sharing rooms. If you land later than 11:00, take a later coach: they leave every 30 to 60 minutes until 21:30. Nothing else moves.</p>
+  <p><b>On accuracy.</b> Checked on 30 November 2026. The free coach, its timetable and its check-in rules come from the operator and the Macao Government Tourism Office; seats are subject to availability. <i>Avengers: Doomsday</i> is listed for Hong Kong on 16 December and <i>Dune: Part Three</i> for the same week. Light Up Macao's sites and 18:00–22:00 hours come from the tourism office's 2026 festival site, which also has the show times. The Sha Tin meeting is on the Jockey Club's official fixture list, which doesn't give the first race time yet. WinterFest's hours come from the Hong Kong Tourism Board, and the bridge port's ATMs from the port's own site. The Macau Port ATMs, the SkyCab's hours, Lock Cha's booking policy and the Macau taxi estimates come from third-party listings. Check bus routes on the day, and treat step counts as estimates from route distances. Every dawn start in Hong Kong is timed to the MTR's first trains, which leave Tsim Sha Tsui from about 06:04.</p>
+</footer>
+
+</div>
+</body>
+</html>
