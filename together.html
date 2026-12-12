@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -226,6 +226,27 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 .gcell.mac.split .bar{background:linear-gradient(90deg,var(--you) 0 50%,var(--grp) 50% 100%)}
 .gcell.part .bar{background:linear-gradient(90deg,var(--you) 0 35%,var(--ink) 35% 100%)}
 @media (max-width:900px){.beds{grid-template-columns:1fr}.bed.mac,.bed.hk{grid-column:auto}}
+
+/* plan B */
+.planb{margin:30px 0 4px;border:2px solid var(--ink);background:var(--surface);padding:4px 22px 18px;scroll-margin-top:200px}
+.pbh{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0 6px}
+.pbk{font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--paper);background:var(--ink);padding:4px 9px}
+.planb h3{font-family:var(--f-disp);font-weight:800;font-size:clamp(1.3rem,3vw,1.75rem);letter-spacing:-.02em;margin:0;line-height:1.1}
+.planb h3 .zh{color:var(--mute);font-weight:500;font-size:.6em;letter-spacing:.06em;margin-left:.4em}
+.pbsum{margin:4px 0 0;color:var(--ink-2);font-size:.96rem;max-width:72ch}
+.pbsum b{color:var(--ink);font-weight:600}
+.pbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin:16px 0 10px}
+.pbgrid > div{background:var(--surface);padding:14px 16px 16px}
+.pbgrid h4{font-family:var(--f-disp);font-weight:700;font-size:.98rem;margin:0 0 9px;letter-spacing:-.01em}
+.pbgrid ul{margin:0;padding-left:17px;font-size:.89rem;color:var(--ink-2);line-height:1.48}
+.pbgrid li{margin-bottom:6px}
+.pbgrid b{color:var(--ink);font-weight:600}
+.pbrules p{margin:0} .pbrules p + p{margin-top:7px}
+.pbfoot{margin:14px 0 0;font-size:.85rem;color:var(--mute);max-width:72ch}
+a.chip{text-decoration:none}
+.chip.pb{color:var(--paper);background:var(--ink);border-color:var(--ink);font-weight:700}
+@media (max-width:760px){.planb{scroll-margin-top:12px}}
+@media (max-width:560px){.planb{padding:2px 14px 14px}}
 </style>
 </head>
 <body>
@@ -250,7 +271,7 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <div class="gcell"><span class="n">FRI 18</span><span class="p">Back to the harbour</span><span class="z">Together · Macau → TST</span><span class="bar"></span></div>
 <div class="gcell"><span class="n">SAT 19</span><span class="p">Central &amp; the Peak at dusk</span><span class="z">Lie-in · Lock Cha · the Peak</span><span class="bar"></span></div>
 <div class="gcell"><span class="n">SUN 20 · race day</span><span class="p">Yum cha &amp; the races</span><span class="z">Sha Tin races · Sham Shui Po dinner</span><span class="bar"></span></div>
-<div class="gcell"><span class="n">MON 21</span><span class="p">Big Buddha &amp; movie night</span><span class="z">Together</span><span class="bar"></span></div>
+<div class="gcell"><span class="n">MON 21</span><span class="p">Big Buddha &amp; movie night</span><span class="z">Together · or <a href="#planb">Plan B: Disneyland</a></span><span class="bar"></span></div>
 <div class="gcell"><span class="n">TUE 22 · fly 14:00</span><span class="p">Out by bus</span><span class="z">Together</span><span class="bar"></span></div>
 </div>
 <div class="beds">
@@ -270,6 +291,7 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <p class="when">Mon 21 Dec · ≈ 20:45 · after the last dinner</p>
 <p><i>Doomsday</i> opens in Hong Kong on <b>Wednesday 16 December</b>, two days ahead of the US, and <i>Dune: Part Three</i> is listed for the same week, so both open while you're in Macau. By Monday the opening rush is over: six seats together on a weekday evening are easy to get and cost less than at the weekend.</p>
 <p>The nearest cinema is straight across the road: <b>Emperor Cinemas, 7/F iSQUARE, 63 Nathan Road</b>, opposite Mirador Mansion, with Hong Kong's largest IMAX screen. Standard seats run roughly <b>HK$75–120</b> and IMAX HK$130–240. Book six together online a couple of days ahead. Films run in English with Chinese subtitles.</p>
+      <p><b>Taking Plan B?</b> Disneyland's night show ends after 21:15, so move the film to Sunday night, after the Sham Shui Po dinner. Weekend seats cost a little more.</p>
 </div>
 
 </div>
@@ -280,7 +302,8 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <table class="mtab">
 <thead><tr><th>Day</th><th>Time</th><th>Meet at</th><th>Getting there</th></tr></thead>
 <tbody>
-<tr class="mac"><td class="d">Thu 17</td><td class="tm">11:45</td><td><b>A-Ma Temple</b>, the front courtyard</td><td>Bus or taxi from the hotel · ≈ 10 min</td></tr>
+<tr class="mac"><td class="d">Wed 16</td><td class="tm">14:50</td><td><b>Vegetarian Lovers</b>, 28 Rua dos Ervanários, for lunch</td><td>Five minutes' walk from Hong Thai Hotel</td></tr>
+        <tr class="mac"><td class="d">Thu 17</td><td class="tm">11:45</td><td><b>A-Ma Temple</b>, the front courtyard</td><td>Bus or taxi from the hotel · ≈ 10 min</td></tr>
 <tr class="mac"><td class="d">Thu 17</td><td class="tm">18:30</td><td><b>Broadway Food Street</b>, beside Galaxy, Cotai</td><td>Next door to Galaxy</td></tr>
 <tr class="mac"><td class="d">Fri 18</td><td class="tm">09:00</td><td><b>Hong Thai Hotel</b> lobby — breakfast, then check out</td><td>Downstairs</td></tr>
 <tr><td class="d">Sat 19</td><td class="tm">13:00</td><td><b>Lock Cha Tea House</b>, Hong Kong Park</td><td>Admiralty MTR, then up through the park</td></tr>
@@ -288,6 +311,8 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <tr><td class="d">Sun 20</td><td class="tm">19:00</td><td><b>Dragon Centre</b>, Yen Chow Street, Sham Shui Po</td><td>Sham Shui Po MTR</td></tr>
 <tr><td class="d">Mon 21</td><td class="tm">10:45</td><td><b>Foot of the Big Buddha steps</b>, Ngong Ping</td><td>Bus 23 from Tung Chung</td></tr>
 <tr><td class="d">Mon 21</td><td class="tm">19:00</td><td><b>Mirador Mansion</b>, Nathan Road entrance</td><td>Our front door</td></tr>
+        <tr><td class="d">Mon 21 · Plan B</td><td class="tm">09:15</td><td><b>Disneyland's gates</b>, outside Disneyland Resort MTR</td><td>MTR from TST at 08:30 · change at Lai King and Sunny Bay</td></tr>
+        <tr><td class="d">Mon 21 · Plan B</td><td class="tm">20:15</td><td><b>Main Street, facing the castle</b>, for Momentous at 21:00</td><td>Inside the park</td></tr>
 <tr><td class="d">Tue 22</td><td class="tm">10:15</td><td><b>Airport-bound A21 stop</b> nearest Mirador on Nathan Road</td><td>Check the stop in the Citybus app the night before</td></tr>
 </tbody>
 </table>
@@ -313,8 +338,8 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <div class="meta"><span class="chip save">Free · saves HK$75 each</span><span class="chip book">Free ticket at the counter · don't pay online</span><span class="chip">Offer runs to 31 Dec 2026</span></div>
 </div></div>
 <div class="stop"><div class="t">12:00</div><div class="s">
-<h4>Lunch airside</h4>
-<p>There's an hour to spare, so eat in the transfer area. Keep the hotel booking and your return flight details to hand: the operator can ask for proof of where you're staying.</p>
+<h4>A snack airside</h4>
+<p>There's an hour to spare: have something light in the transfer area and save lunch for Macau. Keep the hotel booking and your return flight details to hand: the operator can ask for proof of where you're staying.</p>
 </div></div>
 <div class="leg"><div class="t">13:00</div><div class="r"><span class="line" style="--l:var(--azul)">Free coach</span> SkyPier Terminal → Macau Port of the bridge · 45 min · later coaches at 13:30, 14:00 and on until 21:30</div></div>
 <div class="stop"><div class="t">13:45</div><div class="s">
@@ -329,7 +354,13 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <h4>Hong Thai Hotel · drop bags</h4>
 <p>177–179 Rua de Cinco de Outubro, in the old bazaar streets between the Ruins of St Paul's and the Inner Harbour. If the rooms aren't ready, leave the bags and head out.</p>
 </div></div>
-<div class="stop"><div class="t">15:30</div><div class="s">
+
+  <div class="stop"><div class="t">14:50</div><div class="s">
+    <h4>Lunch · Vegetarian Lovers</h4>
+    <p>Five minutes' walk from the hotel, at 28 Rua dos Ervanários: a vegan Chinese place rated 4.9 by more than 300 diners, at under MOP 100 a head. Reviewers rave about the mapo tofu, pan-fried vegetable dumplings, scallion pancakes and coconut pudding, and mock-meat dishes like sweet and sour "pork" keep the meat-eaters happy. It's open 08:00–21:00, so a late lunch is easy. If it's full, Puffin Café, a vegan café near the Ruins of St Paul's, is open 11:00–20:30. On a tighter budget, <b>New Jing Chun</b>, three minutes away at 71 Rua da Barca da Lenha, serves one plain plate of vegetables and tofu with unlimited rice and soup for about MOP 38; it's tiny, so go in twos and threes.</p>
+    <div class="meta"><span class="chip cost">Under MOP 100</span><span class="chip">Pure veg</span></div>
+  </div></div>
+<div class="stop"><div class="t">15:45</div><div class="s">
 <h4>The heritage core in daylight <span class="zh">議事亭前地 · 大三巴</span></h4>
 <p>Senado Square on its black-and-white wave paving, St Dominic's Church, the Ruins of St Paul's — a 1602 Jesuit facade that outlived an 1835 fire — the Na Tcha Temple and Old City Walls hidden behind it, and Monte Fort above. Watch the sun go down from the fort's walls at about 17:45; it closes at 19:00.</p>
 <div class="meta"><span class="chip star">Free</span></div>
@@ -601,8 +632,8 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <div class="dhead">
 <p class="dnum">Mon 21 Dec <span class="tag">Day 6 · together · weekday</span></p>
 <h3>Big Buddha &amp; movie night<span class="zh">大嶼山</span></h3>
-<p class="dsum">Lantau on a weekday, when Ngong Ping is at its quietest. The bus up the mountain for a fraction of the cable car, the Big Buddha, a monastery lunch, and Tai O by boat. The last dinner, then the film.</p>
-<div class="steps"><span class="chip sg">≈ 12,000 steps</span></div>
+<p class="dsum">Lantau on a weekday, when Ngong Ping is at its quietest. The bus up the mountain for a fraction of the cable car, the Big Buddha, a monastery lunch, and Tai O by boat. The last dinner, then the film. <b>Or Plan B:</b> <a href="#planb">Disneyland instead</a>, after the day.</p>
+<div class="steps"><span class="chip sg">≈ 12,000 steps</span><a class="chip pb" href="#planb">Plan B · Disneyland</a></div>
 </div>
 
 <div class="leg"><div class="t">09:00</div><div class="r"><span class="line" style="--l:var(--mtr-tc)">MTR</span> TST → Tung Chung · 40 min</div></div>
@@ -636,6 +667,99 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <div class="t">19:00</div>
 <div><p class="who">All six</p><h4>Last dinner · then the film</h4><p>A final cheap thali in the Mirador or Chungking canteens, then the film at about 20:45 at Emperor Cinemas in iSQUARE, straight across Nathan Road; see the box at the top. Egg waffles on the walk home.</p></div>
 </div>
+
+  <div class="planb" id="planb">
+    <div class="pbh"><span class="pbk">Plan B</span><h3>Disneyland instead<span class="zh">香港迪士尼樂園</span></h3></div>
+    <p class="pbsum">Swap the whole of Monday for Hong Kong Disneyland. If you go, this is the day: <b>your only full weekday in Hong Kong</b>, Hong Kong's schools don't break up until Thursday 24th, and the park is open <b>10:00–21:00</b>, with Momentous, its fireworks show, at 21:00. Plan B replaces the Big Buddha, the monastery lunch and Tai O. The film moves to Sunday night.</p>
+    <div class="steps"><span class="chip sg">All · ≈ 20,000 steps</span><span class="chip cost">Ticket HK$669–759</span><span class="chip book">Buy by Tue 15 Dec</span></div>
+
+    <div class="pbgrid">
+      <div>
+        <h4>Why not another day</h4>
+        <ul>
+          <li><b>Fri 18:</b> you're crossing from Macau with your bags.</li>
+          <li><b>Sat 19:</b> the busiest day for local families, and weekend tickets usually cost more.</li>
+          <li><b>Sun 20:</b> a crowd tracker forecasts it as the busiest of the four, and it's race day.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tickets · by Tue 15 Dec</h4>
+        <ul>
+          <li><b>Official site:</b> HK$669 if Monday is in the cheapest price tier, HK$759 if it's in the next; the price shows at checkout. Bought by 15 Dec, the ticket comes with a free snack worth up to HK$75.</li>
+          <li><b>Sign in to a MyDisney HK account</b> when you buy and you also get a free gift.</li>
+          <li><b>Klook or Agoda</b> only if they're at least HK$75 cheaper for 21 December. Klook's HK$307 flash deal needs PayMe, a Hong Kong-only wallet.</li>
+          <li><b>Date changes</b> are allowed until midnight before the visit, paying any difference. If Monday's forecast is bad, move to Saturday.</li>
+          <li><b>Skip Premier Access and early entry</b> on a moderately busy weekday.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>The night before</h4>
+        <ul>
+          <li>Link everyone's tickets in the <b>Hong Kong Disneyland app</b>, for live waits and show times.</li>
+          <li>Put at least <b>HK$50 on each Octopus</b>.</li>
+          <li><b>Pack lunch.</b> Outside food is allowed if it needs no heating or cooling and doesn't smell strong: sandwiches, buns, fruit, khakhra, protein bars. Not curries.</li>
+          <li><b>A bag no bigger than 56 × 36 × 23 cm</b>, and no wheeled bags.</li>
+          <li>Charge your phone and power bank.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="leg"><div class="t">08:30</div><div class="r"><span class="line" style="--l:var(--mtr-tw)">MTR</span> TST → Lai King → Sunny Bay → Disneyland Resort · ≈ 45 min · HK$22.20 each way on Octopus</div></div>
+
+    <div class="meet">
+      <div class="t">09:15</div>
+      <div><p class="who">All six</p><h4>At the gates, near the front of security</h4><p>Eat breakfast before you leave Tsim Sha Tsui. The park opens at 10:00.</p></div>
+    </div>
+
+    <div class="stop"><div class="t">10:00</div><div class="s">
+      <h4>Straight to World of Frozen</h4>
+      <p>When the park opens, walk past the castle and follow the signs to World of Frozen: <b>Frozen Ever After</b> first, before it builds the park's longest queue, then <b>Wandering Oaken's Sliding Sleighs</b>.</p>
+    </div></div>
+
+    <div class="stop"><div class="t">11:00</div><div class="s">
+      <h4>Mystic Manor &amp; Big Grizzly Mountain</h4>
+      <p><b>Mystic Manor</b> is the ride no other Disney park has, and <b>Big Grizzly Mountain</b>'s runaway mine train is next door. Toy Story Land if the waits are short.</p>
+    </div></div>
+
+    <div class="stop"><div class="t">12:30</div><div class="s">
+      <h4>Parade time: picnic, then Tomorrowland</h4>
+      <p>The <b>"Friendtastic!" Parade</b> pulls the crowds to Main Street, so queues shrink everywhere else. Eat the packed lunch, then <b>Hyperspace Mountain</b>, the <b>Iron Man Experience</b> and <b>Ant-Man and The Wasp: Nano Battle!</b></p>
+    </div></div>
+
+    <div class="stop"><div class="t">14:30</div><div class="s">
+      <h4>Festival of the Lion King</h4>
+      <p>The best show in the park, in Adventureland; it also plays at 17:00 and 18:45. Then the <b>Jungle River Cruise</b>.</p>
+      <div class="meta"><span class="chip star">Don't miss</span></div>
+    </div></div>
+
+    <div class="stop"><div class="t">15:30</div><div class="s">
+      <h4>The free snack</h4>
+      <p>Redeem the ticket's e-voucher at <b>Jessie's Snack Roundup</b> in Toy Story Land (Dole Whip, a Lotso waffle sandwich or Slinky pizza) or <b>Midtown Delights</b> on Main Street (soft serve).</p>
+    </div></div>
+
+    <div class="stop"><div class="t">16:45</div><div class="s">
+      <h4>Second parade, or short queues</h4>
+      <p>Watch it if you missed the first, or use it for re-rides. <b>Mickey and Friends' Christmas Surprise</b> plays at the castle at 17:45.</p>
+    </div></div>
+
+    <div class="stop"><div class="t">18:20</div><div class="s">
+      <h4>The Christmas tree lighting</h4>
+      <p>"A Holiday Wish-Come-True" on Main Street. Evening queues drop after it: re-ride your favourites, and eat what's left of the packed food or a hot meal in the park around 19:00.</p>
+    </div></div>
+
+    <div class="meet">
+      <div class="t">20:15</div>
+      <div><p class="who">All six</p><h4>Main Street, facing the castle</h4><p>Claim a spot 45 minutes ahead for <b>Momentous</b> at 21:00: fireworks, projections on the castle and fountains, about 20 minutes.</p></div>
+    </div>
+
+    <div class="leg"><div class="t">21:30</div><div class="r"><span class="line" style="--l:var(--mtr-tc)">MTR</span> Disneyland Resort → TST · back ≈ 22:15 · the last train leaves at 00:40 · a late thali at the Mirador canteens</div></div>
+
+    <div class="note pbrules">
+      <p><b>Rules for the day.</b> If the app shows a queue of 60 minutes or more, go to another ride and come back. The parades and the Lion King shows are when the rides empty. If anyone gets lost, meet at the castle. Closed for refurbishment that day: the Tarzan rafts, Tarzan's Treehouse and the railway's Main Street station.</p>
+      <p><b>The ones that matter:</b> Frozen Ever After, Mystic Manor, Big Grizzly Mountain, Iron Man, the Lion King and Momentous. Skip character meet queues and a second Frozen ride.</p>
+    </div>
+    <p class="pbfoot">Hours, show times, closures and ticket offers from Hong Kong Disneyland's official calendar and offers pages, checked on 12 December; the crowd forecast is Rope Drop Planner's. Plan B adds about HK$715–805 a head, partly offset by skipping Plan A's Lantau buses and boat.</p>
+  </div>
 </section>
 <!-- ================= TUE 22 ================= -->
 <section class="day">
@@ -677,6 +801,8 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <tr><td><b>Hop Yik Tai</b></td><td>121 Kweilin St, Sham Shui Po</td><td>Rice rolls in sesame, sweet and soy sauce</td><td class="tm">≈ HK$16–22</td><td class="va">Plain rolls, ask</td></tr>
 
 <tr class="mac"><td><b>Woodlands Macau</b></td><td>107–117 Rua de Paris, near Wynn Macau</td><td>Dosa, daily thali</td><td class="tm">≈ MOP 80–120</td><td class="vy">Pure veg</td></tr>
+        <tr class="mac"><td><b>Vegetarian Lovers</b></td><td>28 Rua dos Ervanários, five minutes from the hotel</td><td>Vegan Chinese: mapo tofu, dumplings, scallion pancakes</td><td class="tm">under MOP 100</td><td class="vy">Pure veg</td></tr>
+        <tr class="mac"><td><b>New Jing Chun</b> 新精進素食</td><td>71 Rua da Barca da Lenha, three minutes from the hotel</td><td>One plate of steamed vegetables and tofu, with unlimited rice and soup · no menu, plain</td><td class="tm">≈ MOP 38</td><td class="vy">Vegan</td></tr>
 <tr class="mac"><td><b>Ngao Kei Ka Lei Chon</b></td><td>1 Rua de Cinco de Outubro, your hotel's street</td><td>Curry noodles · Michelin-listed</td><td class="tm">≈ MOP 50–80</td><td class="vn">No</td></tr>
 <tr class="mac"><td><b>Cheong Kei</b></td><td>68 Rua da Felicidade, near the hotel</td><td>Bamboo-pressed noodles · Bib Gourmand 2026</td><td class="tm">≈ MOP 50–70</td><td class="vn">No</td></tr>
 <tr class="mac"><td><b>Nam Ping</b></td><td>Rua de Cinco de Outubro</td><td>Old bakery-café: milk tea, sandwiches, egg sandwich</td><td class="tm">MOP 35–65</td><td class="va">Egg or cheese only</td></tr>
@@ -772,6 +898,9 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <li><b>Toilets:</b> malls and larger MTR stations have the cleanest free ones.</li>
 <li><b>Queue for minibuses and taxis</b> at the marked stands; drivers won't stop just anywhere.</li>
 <li><b>Shared tables:</b> in cha chaan teng, strangers join your table. That's normal.</li>
+<li><b>Landing slips:</b> Macau and Hong Kong each give you a paper slip instead of a stamp. Photograph it, then keep it loose in the passport or paper-clipped to a back page, away from heat and hand sanitiser. Don't tape it, and keep both until you fly home.</li>
+<li><b>A few Cantonese words</b>, good in both cities: 唔該 <i>m-goy</i>, thanks or excuse me, to staff; 多謝 <i>daw-jeh</i>, thanks for a gift; 幾多錢? <i>gay-daw cheen</i>, how much?; 埋單 <i>my-dan</i>, the bill, please; 唔要肉 <i>m yiu yuk</i>, no meat.</li>
+<li><b>Shoes you've already walked in</b>, and blister plasters: the week is about 84,000 steps.</li>
 </ul>
 </div>
 
@@ -783,7 +912,8 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
         <li><b>Tap your zero-markup card at the MTR gates.</b> Contactless Visa and Mastercard pay the same fare as Octopus, so you top up less and strand less cash on the card. Keep the Octopus for minibuses, trams, ferries and the Lantau buses.</li>
         <li><b>Get the Octopus deposit back:</b> run the card down and return it at Tsim Sha Tsui station on Tuesday morning for HK$39 plus any balance. Keeping it as a souvenir? Let it pay the A21 instead: a card can go negative once, by up to HK$35, and the deposit absorbs it.</li>
         <li><b>Eat out at lunch, not dinner.</b> Lunch sets (午市套餐), and dim sum before 11:00 or after 14:00, are often 20–30% cheaper than the same food in the evening.</li>
-        <li><b>Pack breakfasts from India:</b> ready-to-eat poha, upma and instant meals in your checked bag, with hot water from the guesthouse, save about HK$30–50 a morning. Packaged vegetarian food for your own use is generally fine in both cities.</li>
+        <li><b>Pack breakfasts from India:</b> ready-to-eat poha, upma and instant meals in your checked bag, with hot water from the guesthouse, save about HK$30–50 a morning. Sealed, packaged vegetarian food for your own use is fine in Hong Kong. Macau, which you enter first, lists milk products, eggs and fresh fruit and vegetables as goods to declare, so pick dairy-free pouches and leave paneer, ghee, milk sweets and fruit at home. Protein bars are fine in both.</li>
+        <li><b>Dinner from home for the flight or a layover:</b> only dry food gets through transfer security, so take theplas, dry sabzi, lemon rice or idli with podi. Dal, curd rice, chutney, pickle and anything else runny over 100 ml gets taken away. Eat the rice the same night.</li>
         <li><b>Walk past the touts.</b> At Chungking Mansions' entrance they steer you to pricier places, so walk in and choose a canteen yourself. Skip the camera and phone shops on lower Nathan Road too, where tourist prices are common: buy electronics at fixed-price chains like Fortress and Broadway, or in Sham Shui Po.</li>
         <li><b>Dune in IMAX for about HK$85:</b> CineArt MegaBox in Kowloon Bay charged HK$85 for IMAX on Mondays when it opened in 2025, against HK$160 or more at iSQUARE. Confirm when Monday's tickets open, around 17–19 December. The MTR there and back is HK$18.40.</li>
         <li><b>Ask for visitor vouchers.</b> In past winters the Tourism Board gave visitors free HK$100 dining vouchers. A 2026 round isn't confirmed, so ask at the visitor centre by the Tsim Sha Tsui Star Ferry pier.</li>
@@ -817,17 +947,23 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
         <li>Email Hop Inn your arrival time, Friday about 13:00, and ask about leaving bags</li>
         <li class="cw" style="padding:0">Week of 7 Dec</li>
         <li>Install the apps (see Money &amp; apps) and download offline maps</li>
-        <li>Want Disneyland? Its 1-day ticket with a free snack must be bought by 15 Dec (see Deals worth knowing)</li>
+        
         <li class="cw" style="padding:0">13–15 Dec</li>
         <li>Activate roaming packs. If a pack's days run from purchase, time it to cover 16–22 Dec</li>
         <li>Re-check the free coach timetable</li>
         <li>Check Wednesday's show times on the Light Up Macao map, lum.macaotourism.gov.mo</li>
         <li>Check film showtimes at Emperor Cinemas iSQUARE</li>
         <li>Look at MyObservatory's 9-day forecast</li>
+        <li><b>Plan B?</b> Decide as a group and buy Disneyland tickets on the official site by Tue 15 Dec, for the free snack: see <a href="#planb">Plan B</a> under Monday</li>
+        <li>Travel insurance for the week</li>
+        <li>A Splitwise group for shared taxis and meals, settled over UPI at home, and one shared Google Photos album for all six</li>
+        <li>Photos of passports, registrations and bookings in an album that works offline; Find My Device switched on</li>
         <li class="cw" style="padding:0">On the trip</li>
+        <li>The flight: sleep on the overnight leg. Wednesday runs from landing at 11:00 to Light Up Macao late at night</li>
+        <li>Every night: charge phones and power banks, check MyObservatory and the next day's first meet-up, back up the photos</li>
         <li>Wed 16: boarding passes and baggage receipts in hand for the coach counter; patacas from the Macau Port ATM</li>
         <li>Wed 16 or Thu 17: phone Lock Cha about Saturday lunch for six</li>
-        <li>Fri 18: Hong Kong dollars from the bridge port's ATM; Octopus cards; book six seats for Monday's film; check the Sha Tin race card for the first race time</li>
+        <li>Fri 18: Hong Kong dollars from the bridge port's ATM; Octopus cards; book six seats for Monday's film (Sunday's, on Plan B); check the Sha Tin race card for the first race time</li>
       </ul>
 </div>
 <div class="card">
@@ -845,7 +981,7 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
         <dt>Mobile data for the week, bought in India</dt><dd>≈ ₹1,100–1,200</dd>
         <dt class="tot">Total, before hotels</dt><dd class="tot">≈ ₹26,000–30,000</dd>
 </dl>
-<p style="margin-top:12px">That's ≈ HK$2,100–2,400 on the ground, plus the data. The HK$50 Octopus deposit comes back to you.</p>
+<p style="margin-top:12px">That's ≈ HK$2,100–2,400 on the ground, plus the data. The HK$50 Octopus deposit comes back to you. Plan B adds about HK$715–805 a head for Disneyland's ticket and the MTR, partly offset by skipping Plan A's Lantau buses and boat.</p>
 </div>
 <div class="card">
 <h4>Every saving, in one place</h4>
@@ -866,7 +1002,7 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <div class="card">
       <h4>Deals worth knowing</h4>
       <ul>
-        <li><b>Disneyland's Midweek Getaway</b> is HK$535, 20% off, but only on Wednesdays. Your one Wednesday is the Macau crossing, so it would cost you the free coach and the first Macau evening. On another day, the 1-day ticket with a free snack starts at HK$669 if bought by 15 Dec, and two days cost HK$769.</li>
+        <li><b>Disneyland's Midweek Getaway</b> is HK$535, 20% off, but only on Wednesdays. Your one Wednesday is the Macau crossing, so it would cost you the free coach and the first Macau evening. On another day, the 1-day ticket with a free snack starts at HK$669 if bought by 15 Dec, and two days cost HK$769. <a href="#planb">Plan B</a> puts it on Monday, your one full weekday in Hong Kong. Klook's HK$307 flash deal needs PayMe, a Hong Kong-only wallet.</li>
         <li><b>Book online, not at the counter:</b> Sky100 is HK$149 instead of HK$198, and Macau Tower's observation deck about MOP 140 instead of MOP 208. First-time Klook users get an extra new-user discount.</li>
         <li><b>Museum free days miss you:</b> several Hong Kong museums are free on Wednesdays, when you're in Macau, and the Macau Museum on Tuesdays and the 15th, so it's MOP 15 on Thursday.</li>
         <li><b>Happy hour</b> runs roughly 17:00–20:00: beer around HK$50 and cocktails around HK$70, about half the later prices. Some Lan Kwai Fong venues charge ≈ HK$200 entry after 21:00 at weekends.</li>
@@ -885,14 +1021,14 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 <div class="card">
 <h4>Eating vegetarian</h4>
 <p><b>In Hong Kong you're sleeping next to the answer:</b> the canteens of Mirador and Chungking Mansions do full Indian veg thalis for HK$50–80, late.</p>
-<p><b>Macau is the hard part.</b> Its own cooking is pork, chicken and salt cod. <b>Woodlands</b>, at 107–117 Rua de Paris near Wynn Macau, calls itself the city's only Indian vegetarian restaurant: dosas and thalis, lunch 11:30–15:30 and dinner 18:00–22:30. It's Wednesday's dinner. On Thursday, Taipa Village has a few Indian restaurants for lunch; Cotai is thin at night, so expect plain noodles with greens, or ask at Goa Nights in Broadway.</p>
+<p><b>Macau is the hard part.</b> Its own cooking is pork, chicken and salt cod. <b>Woodlands</b>, at 107–117 Rua de Paris near Wynn Macau, calls itself the city's only Indian vegetarian restaurant: dosas and thalis, lunch 11:30–15:30 and dinner 18:00–22:30. It's Wednesday's dinner. For Wednesday's late lunch, Vegetarian Lovers, a vegan Chinese place five minutes from the hotel, is cheaper still. On Thursday, Taipa Village has a few Indian restaurants for lunch; Cotai is thin at night, so expect plain noodles with greens, or ask at Goa Nights in Broadway.</p>
 <p><b>The Cantonese trap:</b> "vegetable" dishes routinely use oyster sauce, lard or chicken stock. Ask for <b>齋</b>. Show the characters:</p>
 <dl class="ph">
 <dt>我食齋</dt><dd>I eat Buddhist vegetarian</dd>
 <dt>唔要蠔油</dt><dd>No oyster sauce</dd>
 <dt>唔要豬油</dt><dd>No lard</dd>
 </dl>
-<p style="margin-top:12px"><b>Built into the week:</b> Woodlands (Wed), thalis at Mirador (Fri, Mon), Lock Cha veg dim sum (Sat), Po Lin monastery (Mon).</p>
+<p style="margin-top:12px"><b>Built into the week:</b> Vegetarian Lovers and Woodlands (Wed), thalis at Mirador (Fri, Mon), Lock Cha veg dim sum (Sat), Po Lin monastery (Mon).</p>
 </div>
 <div class="card">
 <h4>If it rains or the cloud comes down</h4>
@@ -927,7 +1063,7 @@ dl.ph dd{text-align:left;font-family:var(--f-body);font-size:.88rem;color:var(--
 </section>
 <footer class="foot">
 <p><b>Assumptions.</b> Landing at HKG at 11:00 on Wednesday 16 December and flying out at 14:00 on Tuesday 22 December. Two nights at Hong Thai Hotel in Macau (16 and 17 Dec) and four at Hop Inn on Nathan Road (18 to 21 Dec), six people sharing rooms. If you land later than 11:00, take a later coach: they leave every 30 to 60 minutes until 21:30. Nothing else moves.</p>
-<p><b>On accuracy.</b> Checked on 30 November 2026. The free coach, its timetable and its check-in rules come from the operator and the Macao Government Tourism Office; seats are subject to availability. <i>Avengers: Doomsday</i> is listed for Hong Kong on 16 December and <i>Dune: Part Three</i> for the same week. Light Up Macao's sites and 18:00–22:00 hours come from the tourism office's 2026 festival site, which also has the show times. The Sha Tin meeting is on the Jockey Club's official fixture list, which doesn't give the first race time yet. WinterFest's hours come from the Hong Kong Tourism Board, and the bridge port's ATMs from the port's own site. The Macau Port ATMs, the SkyCab's hours, Lock Cha's booking policy and the Macau taxi estimates come from third-party listings. Check bus routes on the day, and treat step counts as estimates from route distances.</p>
+<p><b>On accuracy.</b> Checked on 30 November 2026; Plan B's Disneyland details on 12 December. The free coach, its timetable and its check-in rules come from the operator and the Macao Government Tourism Office; seats are subject to availability. <i>Avengers: Doomsday</i> is listed for Hong Kong on 16 December and <i>Dune: Part Three</i> for the same week. Light Up Macao's sites and 18:00–22:00 hours come from the tourism office's 2026 festival site, which also has the show times. The Sha Tin meeting is on the Jockey Club's official fixture list, which doesn't give the first race time yet. WinterFest's hours come from the Hong Kong Tourism Board, and the bridge port's ATMs from the port's own site. The Macau Port ATMs, the SkyCab's hours, Lock Cha's booking policy and the Macau taxi estimates come from third-party listings. Check bus routes on the day, and treat step counts as estimates from route distances.</p>
 </footer>
 </div>
 </body>
